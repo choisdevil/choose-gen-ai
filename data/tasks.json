@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T08:10:00+09:00",
+  "updatedAt": "2026-12-03T08:10:00+09:00",
   "guidelines": [
     {
       "title": "학교생활기록 작성 및 관리지침 (교육부훈령 제555호, 2026.3.1. 시행)",
@@ -61,9 +61,9 @@
           },
           "alternatives": [
             {
-              "model": "gpt-5-6-sol",
+              "model": "gpt-6-2-sol",
               "effort": "high",
-              "why": "ChatGPT Plus를 이미 쓰고 있다면 생각 강도 High로 비슷한 품질의 초안을 얻을 수 있어요."
+              "why": "ChatGPT Plus를 이미 쓰고 있다면 GPT-6.2 Sol(12월 23일 종료되는 GPT-5.6의 후속, 유료 일반 채팅에 적용 중)로 비슷한 품질의 초안을 얻을 수 있어요."
             }
           ],
           "tips": [
@@ -190,9 +190,9 @@
           },
           "alternatives": [
             {
-              "model": "gpt-5-6-sol",
+              "model": "gpt-6-2-sol",
               "effort": "medium",
-              "why": "GPT-5.6은 ‘2026 수능 LLM 풀이’에서 GPT-6 Astra 다음 상위권으로 보도되어 국어 지문 이해 수준이 검증된 편이에요(모델 메뉴에서 GPT-5.6을 직접 고르세요)."
+              "why": "GPT-6.2 Sol은 ‘2027학년도 수능 LLM 풀이’ 대시보드(자체 450점 환산)에서 449.6점으로 보도되어 국어 지문 이해 수준이 검증된 편이에요."
             }
           ],
           "tips": [
@@ -228,11 +228,6 @@
             }
           },
           "alternatives": [
-            {
-              "model": "gpt-5-6-sol",
-              "effort": "high",
-              "why": "ChatGPT를 주로 쓴다면 생각 강도 High로 같은 작업이 가능해요."
-            },
             {
               "model": "gpt-6-2-sol",
               "effort": "high",
@@ -282,9 +277,9 @@
           },
           "alternatives": [
             {
-              "model": "gpt-5-6-sol",
+              "model": "gpt-6-2-sol",
               "effort": "high",
-              "why": "수능형 문항 풀이에서 만점에 가까운 점수로 보도되어, 만든 문항을 ‘풀어 보게’ 하는 검토용으로도 좋아요(모델 메뉴에서 GPT-5.6 선택)."
+              "why": "‘2027학년도 수능 LLM 풀이’ 대시보드에서 449.6점(자체 450점 환산)으로 보도되어, 만든 문항을 ‘풀어 보게’ 하는 검토용으로도 좋아요."
             }
           ],
           "tips": [
@@ -308,9 +303,9 @@
           ],
           "recommend": {
             "paid": {
-              "model": "gpt-5-6-sol",
+              "model": "gpt-6-2-sol",
               "effort": "high",
-              "why": "‘2026 수능 LLM 풀이’에서 GPT-5.6이 GPT-6 Astra 다음 상위권(만점에 가까운 점수)으로 보도되어, 문항을 직접 풀어 정답을 교차 확인하는 데 알맞아요. 10월 7일부터 기본 메뉴가 GPT-6로 바뀌었으니 GPT-5.6을 직접 고르세요."
+              "why": "‘2027학년도 수능 LLM 풀이’ 대시보드(개인 프로젝트, 공식 성적 아님, 자체 450점 환산)에서 GPT-6.2 Sol이 449.6점으로 보도되어, 문항을 직접 풀어 정답을 교차 확인하는 데 알맞아요. 11월 23일부터 유료 요금제의 일반 채팅에 적용 중이에요(GPT-5.6은 12월 23일 종료 예정)."
             },
             "free": {
               "model": "claude-sonnet-5-5",
@@ -339,8 +334,7 @@
             "정답을 알려 주지 말고 먼저 풀게 한 뒤, 교사 정답과 비교하세요."
           ],
           "cautions": [
-            "AI도 틀립니다. 두 모델의 답이 다르면 교사가 직접 판단하세요.",
-            "유료 추천 GPT-5.6은 OpenAI가 12월 23일 ChatGPT에서 종료할 예정이에요. 그 뒤에는 이 추천이 바뀔 수 있어요."
+            "AI도 틀립니다. 두 모델의 답이 다르면 교사가 직접 판단하세요."
           ]
         },
         {
@@ -368,9 +362,9 @@
           },
           "alternatives": [
             {
-              "model": "gpt-5-6-sol",
+              "model": "gpt-6-2-sol",
               "effort": "high",
-              "why": "ChatGPT Plus 사용자라면 생각 강도 High로 대체할 수 있어요."
+              "why": "ChatGPT Plus 사용자라면 GPT-6.2 Sol(GPT-5.6 후속)로 대체할 수 있어요."
             }
           ],
           "tips": [
@@ -572,9 +566,9 @@
           },
           "alternatives": [
             {
-              "model": "gpt-5-6-sol",
+              "model": "gpt-6-2-sol",
               "effort": "medium",
-              "why": "ChatGPT Plus 사용자라면 생각 강도 Medium으로 충분해요."
+              "why": "ChatGPT Plus 사용자라면 GPT-6.2 Sol(GPT-5.6 후속)로 충분해요."
             }
           ],
           "tips": [
@@ -681,11 +675,6 @@
           },
           "alternatives": [
             {
-              "model": "gpt-5-6-sol",
-              "effort": "medium",
-              "why": "ChatGPT Plus 사용자라면 파일을 올려 표 정리를 맡길 수 있어요."
-            },
-            {
               "model": "gpt-6-2-sol",
               "effort": "medium",
               "why": "ChatGPT Work는 스프레드시트를 직접 만들어 주는 에이전트예요. Plus 이상이면 GPT-6.2 Sol로 표 작업을 맡길 수 있어요."
@@ -724,9 +713,9 @@
           },
           "alternatives": [
             {
-              "model": "gpt-5-6-sol",
+              "model": "gpt-6-2-sol",
               "effort": "high",
-              "why": "ChatGPT Plus 사용자라면 생각 강도 High로 대체할 수 있어요."
+              "why": "ChatGPT Plus 사용자라면 일반 채팅에서 GPT-6.2 Sol(GPT-5.6 후속)로 대체할 수 있어요."
             },
             {
               "model": "gpt-6-2-astra-work",
@@ -847,9 +836,9 @@
           },
           "alternatives": [
             {
-              "model": "gpt-5-6-sol",
+              "model": "gpt-6-2-sol",
               "effort": "medium",
-              "why": "다른 모델로 한 번 더 번역해 비교하면 오역을 찾기 쉬워요."
+              "why": "다른 모델로 한 번 더 번역해 비교하면 오역을 찾기 쉬워요(ChatGPT는 GPT-5.6 후속인 GPT-6.2 Sol)."
             }
           ],
           "tips": [
