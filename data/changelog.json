@@ -1,6 +1,20 @@
 {
   "entries": [
     {
+      "date": "2026-12-05",
+      "summary": "모델·추천 유지, 2027 수능 Claude 순위 표기 정정 (18개 출처 확인)",
+      "changes": [
+        "2027학년도 수능 LLM 풀이: 아주경제·블로그 정리로 GPT-6.2 Astra·Gemini 4 Neon 450점, GPT-6.2 Sol 449.6점(공동 3위), Claude Fable 5.2·Opus 5.5 449.3점 재확인. 450점 2개·449.6점 2개 다음 순위이므로 Claude 표기를 ‘공동 4위’에서 ‘공동 5위’로 정정(오늘 출처 표기와 일치)",
+        "Claude: 공식 페이지 4곳 직접 확인 — 요금제(Pro는 Fable 사용 크레딧, Max·Ultra는 주간 한도 50%)·Fable 5.2·Haiku 5.5 수치 변동 없음, 뉴스룸 새 글 없음(최신 12월 2일 포스트 양자 암호 공동 성명)",
+        "AA 재확인: Fable 5.2 65, GPT-6.2 Astra 62(2위), Gemini 4 Neon 61(xhigh), Carbon 60, Opus 5.5 59, GPT-6.2 Sol 57, Hydrogen 54(xhigh). Arena 텍스트: Carbon 1526·Argon 1521·Neon 1518",
+        "2026 수능 풀이: GPT-6 Astra 450점(Korea Times) 재확인",
+        "OpenAI: 12월 23일 GPT-5.6 Sol(Chat·Work·Codex)·GPT-5.6 Terra(Work·Codex) 종료 예정 재확인(보도 기준) — 그날 이후 gpt-5-6-sol 삭제 예정. 12월 3일 릴리스 노트는 미국 Tax Checkup·플러그인 직접 편집뿐(모델 변경 아님)",
+        "기타(모델 변경 아님): Google Gemini 4 Live 음성 모델 적용·Gemini Tasks 무료 확대(12월 2~3일 보도), ChatGPT Dots Plus 전 세계 확대 재확인",
+        "SNS 후기: 새로 반영한 공개 후기 없음",
+        "확인 불가: GPT-6.2 Sol Chat 탭 추론 단계 메뉴 이름, Chat·Work 통합의 Plus 적용 시점, Neon 앱 사용 한도, Sonnet 5.5 AA 점수, Hydrogen 앱 노력 단계, Carbon 노력 단계·한도, Fable 5.2·GPT-6.2 Arena 순위, Images 2.6 무료 한도, ChatGPT Slides·Space 대상 요금제, 2027 수능 대시보드 원문(접속 차단)·GPT-6.1 Terra 445.8점·K-엑사원 414.7점(오늘 재확인 못 함, 기존 보도 기준 유지)"
+      ]
+    },
+    {
       "date": "2026-12-04",
       "summary": "모델·추천 유지, 2027 수능 LLM 풀이 세부 점수 보완 (19개 출처 확인)",
       "changes": [
@@ -711,20 +725,6 @@
         "참고: GPT-6.1 Sol 출시 초기 속도 저하로 OpenAI가 10월 2일 유료 계정 사용 한도를 전체 초기화했다고 보도(OpenAI 담당자 X 게시물)",
         "확인 불가: Gemini 앱의 Gemini Omni 버전(1.1 여부), ChatGPT Work의 GPT-6 Sol 유지 여부, 무료 Gemini 기본 Flash 버전, Arena 한국어 순위",
         "확인 방식: Anthropic 뉴스룸·Claude for Teachers 페이지만 직접 확인, 나머지는 네트워크 정책 차단으로 검색 결과 요약"
-      ]
-    },
-    {
-      "date": "2026-10-02",
-      "summary": "일일 갱신 — 모델 추가·삭제 없음, 기본 추천 유지 (출처 약 18건 확인)",
-      "changes": [
-        "Gemini 4 Argon(9월 30일 발표): 신뢰 테스트 그룹(Fairwind)에만 제공되고 Gemini 앱·Ultra 요금제에는 아직 없다고 보도되어 목록에 추가하지 않음. Artificial Analysis 지능 지수 53(High)은 signals에 기록",
-        "벤치마크 재확인: AA 지능 지수(Opus 5.5 58 1위 유지), GPT-6.1 Sol AA 분석, 이미지(GPT Image 2.5 계열 1·2위), 영상(Gemini Omni Flash 1위), 수능 풀이 보도. Arena Code WebDev는 오늘 다시 확인하지 못해 삭제",
-        "출처마다 다르게 보도된 수치(영상 Elo 1233/1245, 이미지 1·2위 순서, Opus 5.5 노력별 점수)는 오늘 확정하지 못해 signals와 추천 이유(why) 3곳에서 숫자를 뺌",
-        "SNS 후기: 게시 7일이 지난 X 3건·Threads 1건 삭제, X 1건 추가(GPT-6.1 Sol 버그 수정 테스트). 교사 업무 대상 후기는 찾지 못함",
-        "참고: OpenAI가 10월 1일 ChatGPT Images 2.5 기반 가상 피팅 쇼핑 기능을 발표했다는 보도 — 모델 변화 없음",
-        "확인 불가: ChatGPT Work에 GPT-6 Sol이 계속 남아 있는지, GPT-6.1 Sol 제공 순서(공식 X는 Plus 이상 동시 제공, 일부 보도는 Pro부터 순차), 무료 Gemini 기본 Flash 버전, Arena 한국어 카테고리 순위",
-        "참고하지 않음: 일부 집계 사이트(benchlm.ai)가 AA 지수 1위를 GPT-5.6 Sol 58.9%로 표기했으나 Artificial Analysis 기사와 맞지 않아 반영하지 않음",
-        "확인 방식: Anthropic 뉴스룸만 직접 확인, 나머지는 네트워크 정책 차단으로 검색 결과 요약. 오늘 다시 확인하지 못한 모델은 lastVerified를 이전 날짜로 유지"
       ]
     }
   ]
