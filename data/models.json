@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T08:10:00+09:00",
+  "updatedAt": "2026-12-06T08:10:00+09:00",
   "effortLevels": [
     {
       "id": "low",
@@ -729,7 +729,7 @@
       "released": "2026-11-18",
       "access": {
         "free": false,
-        "plan": "Google AI Pro·Ultra (Gemini 앱 Chat·Tasks의 모델 메뉴 ‘더 깊은 분석’, 웹·모바일·데스크톱, 며칠에 걸쳐 순차 적용 보도). 무료·AI Plus는 Hydrogen"
+        "plan": "Google AI Pro·Ultra (Gemini 앱 Chat·Tasks의 모델 메뉴 ‘더 깊은 분석’, 웹·모바일·데스크톱, 며칠에 걸쳐 순차 적용 보도). 12월 4일부터 Google 검색 AI Mode에서도 AI Pro·Ultra가 선택 가능(AI Mode 기본은 Hydrogen, 9to5Google 보도). 무료·AI Plus는 Hydrogen"
       },
       "summary": "11월 18일 Google이 공개한(앱 반영은 18~19일 보도) Gemini 4 중간급 모델로 코딩·지식 업무용. Gemini 앱 모델 메뉴의 ‘더 깊은 분석(Deeper analysis)’ 자리에서 Gemini 4 Argon을 대체(Gemini 앱 공식 X·9to5Google·The Next Web 보도, Gemini 3.1 Pro도 앱에서 빠졌다는 보도). Artificial Analysis 지능 지수 v5.0.1에서 61점(xhigh)으로 Fable 5.2(65)·GPT-6.2 Astra(62)에 이어 3위, Gemini 4 Carbon(60, high)보다 1점 높음(high 60, medium 55, low 44). 과제당 비용은 xhigh 기준 약 $6.44. 9to5Google은 Hydrogen처럼 사고 단계가 Low·Medium·High·Extra High 4단계라고 보도(‘Low·Medium·High 3단계’라는 다른 보도도 있음). Arena 텍스트 11월 18일 스냅숏에서 1518점(High)으로 3위. ‘2027학년도 수능 LLM 풀이’ 대시보드에서 GPT-6.2 Astra와 함께 450점(자체 환산 만점)으로 공동 1위로 보도됨(ZDNet Korea 등).",
       "effortGuide": {
@@ -765,6 +765,10 @@
         {
           "title": "Artificial Analysis — Gemini 4 Neon 지능 지수",
           "url": "https://artificialanalysis.ai/articles/gemini-4-neon-intelligence-gain"
+        },
+        {
+          "title": "9to5Google — Gemini 4 Neon, Google 검색 AI Mode 제공 (2026-12-04)",
+          "url": "https://9to5google.com/2026/12/04/gemini-4-neon-now-available-for-ai-mode-in-google-search/"
         }
       ]
     },

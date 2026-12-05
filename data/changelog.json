@@ -1,6 +1,19 @@
 {
   "entries": [
     {
+      "date": "2026-12-06",
+      "summary": "모델·추천 유지, Gemini 4 Neon의 Google 검색 AI Mode 제공 반영 (20개 출처 확인)",
+      "changes": [
+        "Gemini 4 Neon: 12월 4일부터 Google 검색 AI Mode에서 AI Pro·Ultra 사용자가 선택 가능(기본은 Hydrogen) — 9to5Google·AI Weekly 보도(검색 요약). Pichai의 ‘API 누적 100조 토큰’ 발언은 회사 발표라 미반영",
+        "Claude: 공식 페이지 4곳 직접 확인 — 요금제(Free는 Fable 없음, Pro는 사용 크레딧, Max·Ultra는 주간 한도 50%)·Fable 5.2·Haiku 5.5 수치 변동 없음. 뉴스룸 새 글은 12월 5일 ‘Anthropic·OpenAI 암호 기술 공동 성명’(모델 변경 아님)",
+        "AA 재확인: Fable 5.2 65, GPT-6.2 Astra 62(2위), Gemini 4 Neon 61(xhigh, 일부 출처 61.4·62), Carbon 60, Opus 5.5 59, GPT-6.2 Sol 57, Hydrogen 54(xhigh). Arena 텍스트: Carbon 1526·Neon 1518(11월 22일 갱신분엔 Neon 1512라는 36Kr 보도)",
+        "2027학년도 수능 LLM 풀이: GPT-6.2 Astra·Neon 450, GPT-6.2 Sol·Argon 449.6(블로그 정리), Claude Fable 5.2·Opus 5.5 449.3·GPT-6.1 Terra 445.8(아주경제), K-엑사원 2.5 414.7(블로그 정리) 재확인. 2026 수능: GPT-6 Astra 450(Korea Times) 재확인",
+        "OpenAI: 12월 23일 GPT-5.6 Sol 종료 예정 재확인(보도 기준), 12월 4일 릴리스 노트는 Pro용 Composer 예측 기능 정식화뿐(모델 변경 아님). 기타: 캘리포니아 주정부 ChatGPT Enterprise 할인 계약 보도",
+        "SNS 후기: 새로 반영한 공개 후기 없음",
+        "확인 불가: Google 검색 AI Mode에서 Carbon을 AI Pro도 쓸 수 있는지(보도 문구가 모호해 Carbon ‘Ultra 전용’ 유지), GPT-6.2 Sol Chat 탭 추론 단계 메뉴 이름, Chat·Work 통합의 Plus 적용 시점, Neon 앱 사용 한도, Sonnet 5.5 AA 점수, Hydrogen 앱 노력 단계, Carbon 노력 단계·한도, Fable 5.2·GPT-6.2 Arena 순위, Images 2.6 무료 한도, ChatGPT Slides·Space 대상 요금제, 2027 수능 대시보드 원문(접속 차단)"
+      ]
+    },
+    {
       "date": "2026-12-05",
       "summary": "모델·추천 유지, 2027 수능 Claude 순위 표기 정정 (18개 출처 확인)",
       "changes": [
@@ -711,20 +724,6 @@
         "OpenAI DevDay 정리 보도: GPT-6 Astra Ultrafast는 Pro 500·Enterprise, GPT-6.1 Sol Ultrafast는 출시 예정 — 모델 목록 변화 없음",
         "SNS 후기: 새로 찾은 공개 후기 없음, 게시 7일 이내 항목만 유지",
         "확인 불가: Google 도움말 원문(support.google.com 차단으로 검색 요약만 확인), Gemini 무료 Flash-Lite의 정확한 버전, GPT-6.1 Sol Pro의 ChatGPT 제공 여부, ChatGPT Work의 GPT-6 Sol 유지 여부, Arena 한국어 순위"
-      ]
-    },
-    {
-      "date": "2026-10-03",
-      "summary": "일일 갱신 — 모델 추가·삭제 없음, 기본 추천 유지 (출처 약 17건 확인)",
-      "changes": [
-        "OpenAI Pro 500 요금제($500/월) 신설과 GPT-6 Astra의 빠른 서비스 단계 Astra Ultrafast(Pro 500 전용, Work·Codex)를 GPT-6 Astra 설명에 추가 — 새 모델이 아니라 기존 모델의 속도 단계",
-        "Claude for Teachers(인증 교사 1년 무료)는 Anthropic 공식 페이지 확인 결과 미국 K-12 교사 전용 → 한국 교사 해당 없음을 Opus 5.5 설명에 표시, 무료 여부(access.free)는 바꾸지 않음",
-        "벤치마크 재확인: Arena 텍스트(Opus 5.5 1위), AA 지능 지수(Opus 58·Sonnet 56·Astra/Argon/Fable 53·GPT-6.1 Sol 52), Gemini 4 Argon AA 분석 추가, 수능 풀이 보도. 영상은 Arena 발표(Omni 1.1 Flash 1위)로 교체",
-        "오늘 다시 확인하지 못한 AA 이미지·영상 항목 삭제, 영상 추천 이유(why)를 Arena 근거로 수정",
-        "SNS 후기: X 1건 추가(GPT-6.1 Sol 사용 한도 효율 후기). 7일 이내 항목만 유지. 교사 업무 대상 후기는 찾지 못함",
-        "참고: GPT-6.1 Sol 출시 초기 속도 저하로 OpenAI가 10월 2일 유료 계정 사용 한도를 전체 초기화했다고 보도(OpenAI 담당자 X 게시물)",
-        "확인 불가: Gemini 앱의 Gemini Omni 버전(1.1 여부), ChatGPT Work의 GPT-6 Sol 유지 여부, 무료 Gemini 기본 Flash 버전, Arena 한국어 순위",
-        "확인 방식: Anthropic 뉴스룸·Claude for Teachers 페이지만 직접 확인, 나머지는 네트워크 정책 차단으로 검색 결과 요약"
       ]
     }
   ]
