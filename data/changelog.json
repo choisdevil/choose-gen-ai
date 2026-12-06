@@ -1,6 +1,21 @@
 {
   "entries": [
     {
+      "date": "2026-12-07",
+      "summary": "모델·추천 유지, Gemini 4 Carbon의 AI Mode 제공 범위(Pro 포함) 반영 (21개 출처 확인)",
+      "changes": [
+        "Gemini 4 Carbon: Google 검색 AI Mode에서는 AI Pro 구독자도 선택 가능하다는 보도(Search Engine Roundtable·Let's Data Science 등, 검색 요약)에 따라 ‘Ultra 전용’을 ‘Gemini 앱은 Ultra 전용, AI Mode는 Pro·Ultra’로 고침 — 어제 ‘확인 불가’로 남긴 항목 정리",
+        "Gemini 4 Neon: 12월 4일부터 AI Mode에서 Pro·Ultra 선택 가능(기본은 Hydrogen) 재확인(9to5Google·Search Engine Roundtable 등)",
+        "ChatGPT(모델 변경 아님, 교사 참고): 12월 11일 모든 요금제에서 맞춤형 GPT(GPTs) 종료 예정, ‘My GPTs → 플러그인으로 옮기기’로 지시문·지식 파일은 이전되지만 사용자 지정 작업(Actions)은 안 옮겨진다는 보도(TechRepublic·Notebookcheck·TextExpander). 같은 날 Advanced·Standard Voice 종료. 이 사이트 추천에는 GPTs를 쓰는 항목이 없어 추천 변경 없음",
+        "Claude: 공식 페이지 4곳 직접 확인 — 요금제(Free는 Fable 없음, Pro는 사용 크레딧, Max·Ultra는 주간 한도 50%)·Fable 5.2·Haiku 5.5 수치 변동 없음. 뉴스룸 새 글은 12월 4일 ‘프런티어 속도 조절을 위한 모델 역량 측정’, 12월 5일 ‘Anthropic·OpenAI 암호 기술 공동 성명’(모델 변경 아님)",
+        "AA 재확인: Fable 5.2 65, GPT-6.2 Astra 62(2위), Gemini 4 Neon 61(xhigh), Carbon 60, Opus 5.5 59, GPT-6.2 Sol 57, Hydrogen 54(xhigh). Arena 텍스트: Carbon 1526·Neon 1518",
+        "2027학년도 수능 LLM 풀이: GPT-6.2 Astra·Neon 450, GPT-6.2 Sol·Argon 449.6, Claude Fable 5.2·Opus 5.5 449.3, GPT-6.1 Terra 445.8, K-엑사원 2.5 414.7 재확인(아주경제·블로그 정리). 2026 수능: GPT-6 Astra 450(Korea Times). GPT-5.6 Sol 12월 23일 종료 예정 재확인",
+        "기타(모델 변경 아님): Google Antigravity 주간 사용자 500만·Gemini 한도 초기화(9to5Google 12월 5일)",
+        "SNS 후기: 새로 반영한 공개 후기 없음",
+        "확인 불가: GPT-6.2 Sol Chat 탭 추론 단계 메뉴 이름, Chat·Work 통합의 Plus 적용 시점, Neon 앱 사용 한도, Sonnet 5.5 AA 점수, Hydrogen 앱 노력 단계, Carbon 노력 단계·한도, Fable 5.2·GPT-6.2 Arena 순위, Images 2.6 무료 한도, ChatGPT Slides·Space 대상 요금제, GPTs 종료 유예 기한(2월 11일·28일로 보도가 갈림), 2027 수능 대시보드 원문(접속 차단)"
+      ]
+    },
+    {
       "date": "2026-12-06",
       "summary": "모델·추천 유지, Gemini 4 Neon의 Google 검색 AI Mode 제공 반영 (20개 출처 확인)",
       "changes": [
@@ -711,19 +726,6 @@
         "OpenAI: 10월 4일 기준 새 모델 발표 없음(가상 피팅·Safeway 연동 등 쇼핑 기능 보도만)",
         "SNS 후기: 새로 찾은 공개 후기 없음",
         "확인 불가: Google 도움말 원문, Gemini 노력 단계·AI Pro Deep Think 적용 날짜, Gemini 4 Argon 앱 제공 날짜, ChatGPT Work의 GPT-6 Sol 유지 여부, Arena 한국어 순위"
-      ]
-    },
-    {
-      "date": "2026-10-04",
-      "summary": "일일 갱신 — 모델 추가·삭제 없음, Gemini 무료 요금제 변경(10월 9일) 예고 반영 (출처 약 16건 확인)",
-      "changes": [
-        "Gemini: 10월 9일부터 무료 사용자는 Flash-Lite만, AI Plus는 Flash-Lite·Flash, Pro는 AI Pro·Ultra 전용이 된다는 보도(Google 도움말 인용, 9to5Google·XDA·Android Headlines 등)를 Gemini Flash·3.1 Pro 설명과 요금제에 반영",
-        "추천: 무료 추천 5개(읽기 수준 조정·평가 문항·문항 검토·피드백·번역)가 Gemini Flash라서 why에 10월 9일 변경 예고를 덧붙임. 오늘은 아직 무료로 쓸 수 있어 access.free와 추천은 유지 — 10월 9일 이후 갱신에서 무료 추천을 다시 정함",
-        "Gemini: 10월 중 모델별 노력(low·medium·high) 단계 추가, AI Pro에 Deep Think 추가 예정 보도 반영(적용 날짜는 확인 불가)",
-        "벤치마크 재확인: Arena 텍스트(Opus 5.5 1위), AA 지능 지수(Opus 58·Sonnet 56·Astra/Argon 53·GPT-6.1 Sol 52), Arena 영상(Omni 1.1 Flash 1위), 수능 풀이 보도. Arena 이미지·Argon 비용 분석은 오늘 재확인하지 못해 삭제",
-        "OpenAI DevDay 정리 보도: GPT-6 Astra Ultrafast는 Pro 500·Enterprise, GPT-6.1 Sol Ultrafast는 출시 예정 — 모델 목록 변화 없음",
-        "SNS 후기: 새로 찾은 공개 후기 없음, 게시 7일 이내 항목만 유지",
-        "확인 불가: Google 도움말 원문(support.google.com 차단으로 검색 요약만 확인), Gemini 무료 Flash-Lite의 정확한 버전, GPT-6.1 Sol Pro의 ChatGPT 제공 여부, ChatGPT Work의 GPT-6 Sol 유지 여부, Arena 한국어 순위"
       ]
     }
   ]
