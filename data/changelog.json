@@ -1,6 +1,19 @@
 {
   "entries": [
     {
+      "date": "2026-12-09",
+      "summary": "모델 이름 갱신(Nano Banana 3 출시 반영), 추천 유지 (21개 출처 확인)",
+      "changes": [
+        "Nano Banana: 12월 8일 Google이 Nano Banana 3 출시 — 개체 단위 편집·레이어·투명 배경·SVG·최대 8K, Gemini 앱·검색·Flow 등에 순차 적용, 만 18세 이상 무료 사용자 포함(Google 블로그·Android Authority·Nacionale 등 검색 요약). 모델 이름을 ‘Nano Banana 3 / 2.1 / Pro’로 바꾸고, 학습 그림 작업의 대안 설명을 3으로 고침(추천 모델 자체는 그대로)",
+        "Claude: 공식 페이지 4곳 직접 확인 — 요금제(Free는 Fable 없음, Pro는 사용 크레딧, Max·Ultra는 주간 한도 50%)·Fable 5.2·Haiku 5.5 수치 변동 없음, 뉴스룸에 12월 7~9일 새 글 없음",
+        "AA 재확인: Fable 5.2 65, GPT-6.2 Astra 62(2위), Gemini 4 Neon 61(xhigh), Carbon 60, Opus 5.5 59, GPT-6.2 Sol 57, Hydrogen 54(xhigh). Arena 텍스트: Carbon 1526·Neon 1518",
+        "2027학년도 수능 LLM 풀이: GPT-6.2 Astra·Neon 450, GPT-6.2 Sol·Argon 449.6, Claude Fable 5.2·Opus 5.5 449.3, GPT-6.1 Terra 445.8, K-엑사원 2.5 414.7 재확인(아주경제·블로그 정리). 2026 수능: GPT-6 Astra 450(Korea Times). GPT-5.6 Sol 12월 23일 종료 예정 재확인",
+        "Gemini: Neon·Carbon 모두 Google 검색 AI Mode에서 AI Pro·Ultra 선택 가능 재확인(9to5Google·FourWeekMBA). 기타(모델 변경 아님): Gemini 앱 광고 준비 정황(구인 공고), ChatGPT가 다시 사용자 이름을 부르도록 변경, OpenAI 캘리포니아 주정부 6주 시범사업(2027년 2월)",
+        "SNS 후기: 새로 반영한 공개 후기 없음",
+        "확인 불가: Nano Banana 3 무료 하루 한도·만 18세 미만 사용 가능 여부·무료 기본 모델 전환 시점, GPT-6.2 Sol Chat 탭 추론 단계 메뉴 이름, Chat·Work 통합의 Plus 적용 시점, Neon 앱 사용 한도, Sonnet 5.5 AA 점수, Hydrogen 앱 노력 단계, Carbon 노력 단계·한도, Fable 5.2·GPT-6.2 Arena 순위, Images 2.6 무료 한도, ChatGPT Slides·Space 대상 요금제, GPTs 종료 유예 기한, 2027 수능 대시보드 원문(접속 차단)"
+      ]
+    },
+    {
       "date": "2026-12-08",
       "summary": "모델·추천 유지 (20개 출처 확인)",
       "changes": [
@@ -716,17 +729,6 @@
         "벤치마크 재확인: Arena 텍스트(Opus 5.5 1위), AA 지능 지수(Opus 58·Sonnet 56·Astra 53·GPT-6 Sol 48), Arena 영상(Omni 1.1 Flash 1위), 수능 풀이 보도. GPT-6.1 Sol AA 분석은 오늘 재확인하지 못해 삭제",
         "SNS 후기: 게시 7일이 지난 X 2건 삭제, 새 공개 후기 없음",
         "확인 불가: Nano Banana 2.1의 무료 제공 범위, Google 도움말 원문, Gemini 4 Argon 앱 제공 날짜, ChatGPT Work의 GPT-6 Sol 유지 여부, Arena 한국어 순위"
-      ]
-    },
-    {
-      "date": "2026-10-06",
-      "summary": "일일 갱신 — 모델 추가·삭제 없음, 추천 유지 (출처 약 12건 확인)",
-      "changes": [
-        "새 모델 발표 없음: Anthropic 뉴스룸(직접 확인), OpenAI(EU 텍스트 워터마크·이미지 생성 중 광고 테스트 발표뿐), Google(10월 9일 무료·AI Plus 모델 제한 재보도)",
-        "Gemini 무료 추천 5곳의 10월 9일 변경 예고 유지 — 10월 9일 이후 갱신에서 무료 추천을 다시 정함",
-        "벤치마크 재확인: Arena 텍스트(Opus 5.5 1위), AA 지능 지수(Opus 58·Sonnet 56·Astra 53·GPT-6.1 Sol 52), Arena 영상(Omni 1.1 Flash 1위), 수능 풀이 보도(447.5점 Claude 모델명은 보도마다 달라 생략)",
-        "SNS 후기: 게시 7일이 지난 X 1건 삭제, X 1건 추가(GPT-6.1 Sol 사용 소감). 교사 업무 대상 후기는 찾지 못함",
-        "확인 불가: Google 도움말 원문, Gemini 노력 단계·AI Pro Deep Think 적용 날짜, Gemini 4 Argon 앱 제공 날짜, ChatGPT Work의 GPT-6 Sol 유지 여부, Arena 한국어 순위"
       ]
     }
   ]

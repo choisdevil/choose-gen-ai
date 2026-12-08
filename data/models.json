@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T08:10:00+09:00",
+  "updatedAt": "2026-12-09T08:10:00+09:00",
   "effortLevels": [
     {
       "id": "low",
@@ -44,7 +44,7 @@
         "max": "모델 Opus 5.5, 노력 Max. 응답이 느리고 사용량을 많이 씁니다."
       },
       "verification": "official",
-      "lastVerified": "2026-12-08",
+      "lastVerified": "2026-12-09",
       "sources": [
         {
           "title": "Anthropic — Claude Opus 5.5",
@@ -84,7 +84,7 @@
         "max": "모델 Sonnet 5.5, 노력 Max. 선택지가 없으면 가장 높은 단계를 쓰세요."
       },
       "verification": "official",
-      "lastVerified": "2026-12-08",
+      "lastVerified": "2026-12-09",
       "sources": [
         {
           "title": "Anthropic — Claude Sonnet 5.5",
@@ -120,7 +120,7 @@
         "max": "모델 Fable 5.2, 노력 Max. 사용 크레딧·한도를 빨리 씁니다."
       },
       "verification": "official",
-      "lastVerified": "2026-12-08",
+      "lastVerified": "2026-12-09",
       "sources": [
         {
           "title": "Anthropic — Introducing Claude Fable 5.2 and Claude Mythos 5.2",
@@ -160,7 +160,7 @@
         "max": "모델 Fable 5.1, 노력 Max."
       },
       "verification": "official",
-      "lastVerified": "2026-12-08",
+      "lastVerified": "2026-12-09",
       "sources": [
         {
           "title": "Anthropic — Claude Fable 5.1",
@@ -192,7 +192,7 @@
         "max": "모델 Haiku 5.5, 노력 Max. 복잡한 결과물이 필요하면 Haiku보다 Sonnet 5.5·Opus 5.5가 알맞아요."
       },
       "verification": "official",
-      "lastVerified": "2026-12-08",
+      "lastVerified": "2026-12-09",
       "sources": [
         {
           "title": "Anthropic — Introducing Claude Haiku 5.5",
@@ -228,7 +228,7 @@
         "max": "생각 강도 Pro — Pro 요금제 전용(GPT-6 메뉴에서는 GPT-6 Pro=Astra). Plus라면 High를 쓰세요."
       },
       "verification": "search-summary",
-      "lastVerified": "2026-12-08",
+      "lastVerified": "2026-12-09",
       "sources": [
         {
           "title": "OpenAI — GPT-6 and Intelligent UI for everyone (2026-10-07)",
@@ -364,7 +364,7 @@
         "max": "Work 모드 → 모델 GPT-6.2 Astra → 가장 높은 추론 수준. 한도를 빨리 쓰니 꼭 필요한 일에만."
       },
       "verification": "search-summary",
-      "lastVerified": "2026-12-08",
+      "lastVerified": "2026-12-09",
       "sources": [
         {
           "title": "OpenAI — Introducing GPT-6.2 Astra and Sol",
@@ -412,7 +412,7 @@
         "max": "Work 모드 → 모델 GPT-6.2 Sol → 가장 높은 추론 수준. 더 어려운 작업이면 같은 Work 모드에서 GPT-6.2 Astra를 고르세요."
       },
       "verification": "search-summary",
-      "lastVerified": "2026-12-08",
+      "lastVerified": "2026-12-09",
       "sources": [
         {
           "title": "OpenAI — Introducing GPT-6.2 Astra and Sol",
@@ -496,7 +496,7 @@
         "max": "Work 모드 → GPT-6 Astra → 추론 수준 높음(Higher, 최고 단계). 한도를 빨리 쓰니 꼭 필요한 일에만."
       },
       "verification": "search-summary",
-      "lastVerified": "2026-12-08",
+      "lastVerified": "2026-12-09",
       "sources": [
         {
           "title": "OpenAI — GPT-6 Astra",
@@ -704,7 +704,7 @@
         "max": "모델 4 Carbon, 보이는 가장 높은 노력 단계. 단계 구성은 확인 불가."
       },
       "verification": "search-summary",
-      "lastVerified": "2026-12-08",
+      "lastVerified": "2026-12-09",
       "sources": [
         {
           "title": "9to5Google — Gemini 4 Carbon rolling out to Gemini app for AI Ultra (2026-11-10)",
@@ -744,7 +744,7 @@
         "max": "모델 4 Neon → Extra High가 가장 높은 단계예요(별도 max 없음). AI Ultra라면 Gemini 4 Carbon(가장 복잡한 작업)도 고를 수 있어요."
       },
       "verification": "search-summary",
-      "lastVerified": "2026-12-08",
+      "lastVerified": "2026-12-09",
       "sources": [
         {
           "title": "Google — Introducing Gemini 4 Neon",
@@ -796,7 +796,7 @@
         "max": "AI Pro 이상이면 Gemini 4 Neon(가장 높은 사고 단계), AI Ultra라면 Gemini 4 Carbon을 고르세요."
       },
       "verification": "search-summary",
-      "lastVerified": "2026-12-08",
+      "lastVerified": "2026-12-09",
       "sources": [
         {
           "title": "Google — Introducing Gemini 4 Hydrogen (2026-11-12)",
@@ -894,16 +894,16 @@
     },
     {
       "id": "nano-banana",
-      "name": "Nano Banana 2·2.1 / Nano Banana Pro",
+      "name": "Nano Banana 3 / 2.1 / Pro",
       "vendor": "Google",
       "product": "Gemini",
       "url": "https://gemini.google.com",
-      "released": "2026-02 (Nano Banana 2)",
+      "released": "2026-12-08 (Nano Banana 3)",
       "access": {
         "free": true,
-        "plan": "Gemini 앱 기본 이미지 생성(Nano Banana 2). 요금제별 한도 다름"
+        "plan": "Gemini 앱 이미지 생성. 12월 8일 출시된 Nano Banana 3는 만 18세 이상 모든 Gemini 사용자(무료 포함)에게 순차 제공, 요금제별 한도 다름(무료는 한 번에 최대 4장, AI Pro·Ultra는 10장이라는 보도)"
       },
-      "summary": "Gemini 앱의 이미지 생성 모델(512px~4K). 10월 6일 Nano Banana 2.1이 정식 출시되어 Gemini 앱·AI Mode·Flow 등에 순차 적용 중이라고 보도됨(편집·인물 일관성·글자 표현 개선). 무료 요금제에서 2.1이 기본이 되는 시점은 확인하지 못함. Nano Banana Pro는 Gemini 앱·NotebookLM·Slides·Vids에서 제공. 3월 31일부터 만 18세 미만도 이미지 생성 가능(편집은 18세 이상).",
+      "summary": "12월 8일 Google이 Nano Banana 3를 공개(Google 공식 블로그·Android Authority 등 보도): 개체 단위 편집, 레이어, 투명 배경 PNG, SVG 출력, 최대 8K를 지원하고 Gemini 앱·Google 검색·Flow 등에 전 세계 순차 적용. 무료 사용자도 쓸 수 있으나 만 18세 이상 대상이라는 보도이며, 하루 무료 한도는 공개되지 않음(확인 불가). 이전 모델 Nano Banana 2.1(10월 6일 출시)·Nano Banana Pro(NotebookLM·Slides·Vids)도 있음. 3월 31일부터 만 18세 미만도 이미지 생성이 가능했지만(편집은 18세 이상), 18세 미만이 Nano Banana 3를 쓸 수 있는지는 확인 불가.",
       "effortGuide": {
         "low": "이미지 생성에는 노력 설정이 없어요. 기본 그대로 쓰세요.",
         "medium": "이미지 생성에는 노력 설정이 없어요. 기본 그대로 쓰세요.",
@@ -912,8 +912,16 @@
         "max": "노력 설정은 없어요. 원하는 구도·글자·스타일을 구체적으로 적으세요."
       },
       "verification": "search-summary",
-      "lastVerified": "2026-10-07",
+      "lastVerified": "2026-12-09",
       "sources": [
+        {
+          "title": "Google — Nano Banana 3 (2026-12-08)",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+        },
+        {
+          "title": "Android Authority — Nano Banana 3 기능·제공 범위",
+          "url": "https://www.androidauthority.com/google-gemini-nano-banana-3-3743990/"
+        },
         {
           "title": "Google Workspace Updates — Nano Banana 2",
           "url": "https://workspaceupdates.googleblog.com/2026/02/introducing-nano-banana-2-in-gemini-app.html"

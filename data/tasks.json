@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T08:10:00+09:00",
+  "updatedAt": "2026-12-09T08:10:00+09:00",
   "guidelines": [
     {
       "title": "학교생활기록 작성 및 관리지침 (교육부훈령 제555호, 2026.3.1. 시행)",
@@ -1023,7 +1023,7 @@
             {
               "model": "nano-banana",
               "effort": "low",
-              "why": "Gemini를 쓴다면 기본 이미지 생성(Nano Banana 2)으로 만들 수 있어요."
+              "why": "Gemini를 쓴다면 12월 8일 나온 Nano Banana 3로 만들 수 있어요(투명 배경 PNG 지원 보도, 만 18세 이상 대상)."
             }
           ],
           "tips": [
