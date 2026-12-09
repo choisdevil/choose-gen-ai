@@ -1,6 +1,19 @@
 {
   "entries": [
     {
+      "date": "2026-12-10",
+      "summary": "모델·추천 유지 (20개 출처 확인)",
+      "changes": [
+        "Claude: 공식 페이지 4곳 직접 확인 — 요금제(Free는 Fable 없음, Pro는 사용 크레딧, Max·Ultra는 주간 한도 50%)·Fable 5.2·Haiku 5.5 수치 변동 없음, 뉴스룸에 12월 8~10일 새 글 없음",
+        "AA 재확인: Fable 5.2 65(64.6), GPT-6.2 Astra 62(2위), Gemini 4 Neon 61(xhigh), Carbon 60, Opus 5.5 59, GPT-6.2 Sol 57, Hydrogen 54(xhigh). Arena 텍스트: Carbon 1526·Argon 1521·Neon 1518",
+        "2027학년도 수능 LLM 풀이: GPT-6.2 Astra·Neon 450, GPT-6.2 Sol·Argon 449.6, Claude Fable 5.2·Opus 5.5 449.3, GPT-6.1 Terra 445.8, K-엑사원 2.5 414.7 재확인(아주경제·블로그 정리). 2026 수능: GPT-6 Astra 450(Korea Times). GPT-5.6 Sol 12월 23일 종료 예정 재확인",
+        "Nano Banana 3: 12월 8일 Google 블로그 공개 재확인. 오늘 검색에서는 만 18세 미만 사용 여부·무료 하루 한도에 대한 새 정보를 찾지 못함(검색 결과가 2025년 Nano Banana Pro 한도 기사뿐)",
+        "기타(모델 변경 아님): Google Workspace용 ‘Gemini agent’·‘minis’ 전 세계 기업 고객 순차 제공(관리자가 Claude 모델 추가 가능, 12월 9일 9to5Google·CNBC), AI Ultra로 외부 코딩 에이전트에서 Gemini 4 사용 시범(2027년 1월 9일까지); OpenAI는 위험 대화 차단 기능 발표(12월 9일 CNBC)·Dots 전용 이메일 Dotmail 출시",
+        "SNS 후기: 새로 반영한 공개 후기 없음",
+        "확인 불가: Nano Banana 3 무료 하루 한도·만 18세 미만 사용 가능 여부·무료 기본 모델 전환 시점, GPT-6.2 Sol Chat 탭 추론 단계 메뉴 이름, Chat·Work 통합의 Plus 적용 시점, Neon 앱 사용 한도, Sonnet 5.5 AA 점수, Hydrogen 앱 노력 단계, Carbon 노력 단계·한도, Fable 5.2·GPT-6.2 Arena 순위, Images 2.6 무료 한도, ChatGPT Slides·Space 대상 요금제, GPTs 종료 유예 기한, 2027 수능 대시보드 원문(접속 차단)"
+      ]
+    },
+    {
       "date": "2026-12-09",
       "summary": "모델 이름 갱신(Nano Banana 3 출시 반영), 추천 유지 (21개 출처 확인)",
       "changes": [
@@ -717,18 +730,6 @@
         "SNS 후기: 게시 7일이 지난 X 1건 삭제. Haiku 5.5 관련 X 게시물은 대부분 제조사 수치 재인용·판매사 홍보라 반영하지 않음",
         "Gemini: 10월 9일 무료 Flash-Lite 전환 예고는 그대로 — 내일 갱신에서 무료 추천 5곳을 다시 정함",
         "확인 불가: Haiku 5.5의 앱 내 노력 선택지 제공 여부, 무료·Go 계정별 GPT-6 Luna 적용 시점, Plus의 GPT-6 Extra High 선택 가능 여부, Haiku 5.5 독립 벤치마크, Arena 한국어 순위"
-      ]
-    },
-    {
-      "date": "2026-10-07",
-      "summary": "일일 갱신 — 모델 추가·삭제 없음, 추천 유지 (출처 약 11건 확인)",
-      "changes": [
-        "Nano Banana: 10월 6일 Nano Banana 2.1 정식 출시, Gemini 앱 등에 순차 적용 중이라는 보도를 모델 설명에 반영(무료 기본 모델 전환 시점은 확인 불가)",
-        "새 언어 모델 발표 없음: Anthropic 뉴스룸(10월 6일 사이버 검증 프로그램 확대뿐, 직접 확인), OpenAI(10월 6일 일부 서비스 오류·파트너십 보도), Google(Gemini 3.8 Live 음성·Windows 앱 등 기능 보도)",
-        "Gemini 무료 추천 5곳의 10월 9일 변경 예고 유지",
-        "벤치마크 재확인: Arena 텍스트(Opus 5.5 1위), AA 지능 지수(Opus 58·Sonnet 56·Astra 53·GPT-6 Sol 48), Arena 영상(Omni 1.1 Flash 1위), 수능 풀이 보도. GPT-6.1 Sol AA 분석은 오늘 재확인하지 못해 삭제",
-        "SNS 후기: 게시 7일이 지난 X 2건 삭제, 새 공개 후기 없음",
-        "확인 불가: Nano Banana 2.1의 무료 제공 범위, Google 도움말 원문, Gemini 4 Argon 앱 제공 날짜, ChatGPT Work의 GPT-6 Sol 유지 여부, Arena 한국어 순위"
       ]
     }
   ]
