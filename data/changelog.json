@@ -1,6 +1,20 @@
 {
   "entries": [
     {
+      "date": "2026-12-11",
+      "summary": "모델·추천 유지 (20개 출처 확인)",
+      "changes": [
+        "Claude: 공식 페이지 4곳 직접 확인 — 요금제(Free는 Fable 없음, Pro는 사용 크레딧, Max·Ultra는 주간 한도 50%)·Fable 5.2·Haiku 5.5 수치 변동 없음, 뉴스룸에 12월 9~11일 새 글 없음",
+        "AA 재확인: Fable 5.2 65(64.6), GPT-6.2 Astra 62(2위), Gemini 4 Neon 61(xhigh), Carbon 60, Opus 5.5 59, GPT-6.2 Sol 57, Hydrogen 54(xhigh). Arena 텍스트: Carbon 1526·Neon 1518",
+        "2027학년도 수능 LLM 풀이: GPT-6.2 Astra·Neon 450, GPT-6.2 Sol·Argon 449.6, Claude Fable 5.2·Opus 5.5 449.3, GPT-6.1 Terra 445.8, K-엑사원 2.5 414.7 재확인(아주경제·블로그 정리). 2026 수능: GPT-6 Astra 450(Korea Times). GPT-5.6 Sol 12월 23일 종료 예정 재확인",
+        "Nano Banana: Google 도움말에는 이미지 생성 무료 한도(Nano Banana 2 기준 하루 최대 20장)와 ‘18세 미만 개인 계정 이용 불가’ 문구가 남아 있으나, 3월 31일 Workspace 공지(18세 미만 생성 허용)와 어긋나고 Nano Banana 3 기준 안내는 찾지 못해 사이트 문구는 그대로 둠",
+        "기타(모델 변경 아님): ChatGPT 웹·Codex 웹 일시 장애 후 복구(12월 10일), Dots 전화 걸기 시험·위험 대화 차단 기능; Gemini in Chrome 채팅으로 스킬 만들기(12월 10일), Pichai가 소비자용 개인 에이전트 ‘곧’ 출시 언급(시점 미정)",
+        "예정 재확인: 12월 11일(미국 기준) ChatGPT 맞춤형 GPT·Advanced/Standard Voice 종료 — 실제 종료 여부는 다음 갱신에서 확인",
+        "SNS 후기: 새로 반영한 공개 후기 없음",
+        "확인 불가: Nano Banana 3 무료 하루 한도·만 18세 미만 사용 가능 여부·무료 기본 모델 전환 시점, GPT-6.2 Sol Chat 탭 추론 단계 메뉴 이름, Chat·Work 통합의 Plus 적용 시점, Neon 앱 사용 한도, Sonnet 5.5 AA 점수, Hydrogen 앱 노력 단계, Carbon 노력 단계·한도, Fable 5.2·GPT-6.2 Arena 순위, Images 2.6 무료 한도, ChatGPT Slides·Space 대상 요금제, GPTs 종료 유예 기한, 2027 수능 대시보드 원문(접속 차단)"
+      ]
+    },
+    {
       "date": "2026-12-10",
       "summary": "모델·추천 유지 (20개 출처 확인)",
       "changes": [
@@ -716,20 +730,6 @@
         "벤치마크: AA 지능 지수 재확인(Haiku 5.5 추가). Arena 텍스트는 10월 보도 중 Opus 5.5 4위라는 정리가 있어 현재 순위를 확인 불가로 표시",
         "새 SNS 후기 없음(교사 대상 후기 포함)",
         "확인 불가: Gemini 무료 Flash-Lite의 정확한 버전, 무료 Claude의 노력 선택지 제공 여부, Arena 텍스트 현재 순위·한국어 순위, Plus의 GPT-6 Extra High 선택 가능 여부"
-      ]
-    },
-    {
-      "date": "2026-10-08",
-      "summary": "일일 갱신 — Claude Haiku 5.5 추가(모델 19개), ChatGPT 일반 채팅 GPT-6 전환 반영 (출처 약 16건 확인)",
-      "changes": [
-        "추가: Claude Haiku 5.5 (10월 7일, Anthropic 공식 페이지 직접 확인) — 무료 포함 모든 요금제에서 선택 가능, Haiku 첫 노력 조절 지원. 번역 업무 대안 추천에 추가",
-        "ChatGPT: 10월 7일부터 일반 채팅 모델 메뉴의 기본이 GPT-6(Plus 이상은 GPT-6 Sol, Pro는 GPT-6 Pro=Astra)로 바뀌고, 무료·Go는 10월 8일부터 GPT-6 Luna로 순차 전환(OpenAI 발표·MacRumors 등). GPT-6 Sol·Luna 설명과 노력 안내를 일반 채팅 기준으로 수정",
-        "GPT-5.6 Sol 추천은 유지하되, 모델 메뉴에서 GPT-5.6을 직접 골라야 한다는 안내를 노력 안내·추천 이유에 추가(OpenAI 도움말: 직접 고른 GPT-5.6은 유지)",
-        "수정: 수능 풀이의 GPT-5.6 Sol 448.5점은 보도마다 446.5점·Astra 고난도 모드 점수 등으로 엇갈려 추천 이유 3곳과 signals에서 숫자를 뺌",
-        "벤치마크 재확인: Arena 텍스트(Opus 5.5 1위), AA 지능 지수(Opus 58·Sonnet 56·Astra/Fable 53·GPT-6 Sol 48). Haiku 5.5 제조사 비교표 추가. Arena 영상은 오늘 재확인하지 못해 삭제",
-        "SNS 후기: 게시 7일이 지난 X 1건 삭제. Haiku 5.5 관련 X 게시물은 대부분 제조사 수치 재인용·판매사 홍보라 반영하지 않음",
-        "Gemini: 10월 9일 무료 Flash-Lite 전환 예고는 그대로 — 내일 갱신에서 무료 추천 5곳을 다시 정함",
-        "확인 불가: Haiku 5.5의 앱 내 노력 선택지 제공 여부, 무료·Go 계정별 GPT-6 Luna 적용 시점, Plus의 GPT-6 Extra High 선택 가능 여부, Haiku 5.5 독립 벤치마크, Arena 한국어 순위"
       ]
     }
   ]
