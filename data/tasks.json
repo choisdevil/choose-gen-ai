@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T08:10:00+09:00",
+  "updatedAt": "2026-12-12T08:10:00+09:00",
   "guidelines": [
     {
       "title": "학교생활기록 작성 및 관리지침 (교육부훈령 제555호, 2026.3.1. 시행)",
@@ -718,9 +718,9 @@
               "why": "ChatGPT Plus 사용자라면 일반 채팅에서 GPT-6.2 Sol(GPT-5.6 후속)로 대체할 수 있어요."
             },
             {
-              "model": "gpt-6-2-astra-work",
+              "model": "gpt-6-3-astra",
               "effort": "high",
-              "why": "Plus 요금제도 Work 모드에서 OpenAI 최상위 모델 GPT-6.2 Astra로 긴 보고서를 문서 파일로 완성할 수 있어요(Work 사용 한도 차감)."
+              "why": "Plus 요금제도 12월 11일 나온 OpenAI 최상위 모델 GPT-6.3 Astra로 긴 보고서를 완성할 수 있어요(GPT-6.2 Astra보다 사용량 3배)."
             }
           ],
           "tips": [
@@ -976,9 +976,9 @@
               "why": "선행연구 찾기는 출처를 붙여 주는 Deep Research가 편해요."
             },
             {
-              "model": "gpt-6-2-astra-work",
+              "model": "gpt-6-3-astra",
               "effort": "high",
-              "why": "ChatGPT Plus 사용자라면 Work 모드에서 GPT-6.2 Astra로 연구 자료를 정리한 문서를 받을 수 있어요(Artificial Analysis 지능 지수 62점, max 노력)."
+              "why": "ChatGPT Plus 사용자라면 GPT-6.3 Astra로 연구 자료를 정리할 수 있어요(Artificial Analysis 지능 지수 64점, max 노력 — Fable 5.2 다음 2위)."
             }
           ],
           "tips": [

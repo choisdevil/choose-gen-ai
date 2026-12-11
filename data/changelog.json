@@ -1,6 +1,21 @@
 {
   "entries": [
     {
+      "date": "2026-12-12",
+      "summary": "GPT-6.3 Astra 추가, 대안 추천 2곳 교체 (24개 출처 확인)",
+      "changes": [
+        "모델 추가: GPT-6.3 Astra(12월 11일 공개) — ChatGPT·Codex의 Plus·Pro·Business·Enterprise·Edu 순차 제공, Plus·Pro·Business는 GPT-6.2 Astra보다 사용량 3배, API 가격 동일(OpenAI Developers X·CNBC·MacRumors·Fortune·The Decoder, 검색 요약). AA 지능 지수 64점(max)으로 2위(Artificial Analysis·Crypto Briefing·MLQ)",
+        "추천 변경: 기획·보고서 작성(plan-report)과 연구·논문(academic)의 대안을 GPT-6.2 Astra → GPT-6.3 Astra로 교체. GPT-6.2 Astra는 종료 발표가 없어 목록에 유지",
+        "ChatGPT: 12월 11일 맞춤형 GPT 종료 예정을 OpenAI 도움말(마이그레이션 FAQ)로 재확인 — 대화 기록은 유지, Advanced·Standard Voice는 Live voice로 전환. 실제 종료 완료 보도는 아직 확인 못함",
+        "Claude: 공식 페이지 4곳 직접 확인 — 요금제·Fable 5.2·Haiku 5.5 수치 변동 없음. 뉴스룸 새 글은 12월 10일 ‘8월 위험 보고서의 정렬·AI R&D 위험 평가 갱신’(모델 변경 아님)",
+        "AA 재확인: Fable 5.2 65, GPT-6.3 Astra 64, GPT-6.2 Astra 62, Gemini 4 Neon 61(xhigh), Carbon 60, Opus 5.5 59, GPT-6.2 Sol 57, Hydrogen 54(xhigh). Arena 텍스트: Carbon 1526·Neon 1518",
+        "2027학년도 수능 LLM 풀이: GPT-6.2 Astra·Neon 450, GPT-6.2 Sol·Argon 449.6, Claude Fable 5.2·Opus 5.5 449.3, GPT-6.1 Terra 445.8, K-엑사원 2.5 414.7 재확인. 2026 수능: GPT-6 Astra 450(Korea Times). GPT-5.6 Sol 12월 23일 종료 예정 재확인",
+        "기타(모델 변경 아님): Google Gemini Transcribe 1·Transcribe Live 1(음성 받아쓰기, Gemini 앱·YouTube 자막에도 적용), Gemini 연결 앱 70개 이상으로 확대, Workspace Gemini agent 기본 모델은 Neon",
+        "SNS 후기: 새로 반영한 공개 후기 없음",
+        "확인 불가: GPT-6.3 Astra가 일반 Chat 탭에도 나오는지·ChatGPT 메뉴의 추론 단계 이름·Persistent 모드 대상 요금제, GPT-6.2 Astra 종료 일정, Nano Banana 3 무료 하루 한도·만 18세 미만 사용 가능 여부, GPT-6.2 Sol Chat 탭 추론 단계 메뉴 이름, Chat·Work 통합의 Plus 적용 시점, Neon 앱 사용 한도, Sonnet 5.5 AA 점수, Hydrogen 앱 노력 단계, Carbon 노력 단계·한도, Fable 5.2·GPT-6.2 Arena 순위, Images 2.6 무료 한도, 2027 수능 대시보드 원문(접속 차단)"
+      ]
+    },
+    {
       "date": "2026-12-11",
       "summary": "모델·추천 유지 (20개 출처 확인)",
       "changes": [
@@ -716,20 +731,6 @@
         "수능 풀이: GPT-6 Astra 450점만 재확인, 다른 모델 점수는 보도마다 달라 확정하지 않음",
         "SNS 후기: X 2건 추가(Haiku 5.5 개인 비교 테스트, 모두 코딩 과제). 교사 업무 대상 후기는 찾지 못함",
         "확인 불가: Arena 텍스트 현재 1위, Gemini 무료 Flash-Lite 버전, 무료 Claude의 노력 선택지, Plus의 GPT-6 Extra High 선택 가능 여부"
-      ]
-    },
-    {
-      "date": "2026-10-09",
-      "summary": "일일 갱신 — Gemini 무료 요금제 변경으로 무료 추천 5개 교체 (출처 약 12건 확인)",
-      "changes": [
-        "Gemini Flash: 10월 9일부터 무료 사용자는 Flash-Lite만 쓸 수 있어 access.free를 false로 바꾸고 요금제를 AI Plus 이상으로 수정(Notebookcheck 등 다수 보도, Google 도움말 원문은 접속 차단으로 미확인)",
-        "추천 변경(무료): 읽기 수준 조정·시험 문항 출제·문항 검토·서술형 피드백 → Claude Sonnet 5.5(무료 선택 가능 모델 중 AA 지능 지수 최고 56), 다문화 안내문 번역 → Claude Haiku 5.5(무료, 대량·빠른 작업용)",
-        "활동지 대안의 Gemini Flash 안내를 AI Plus 이상 필요로 수정",
-        "Claude Haiku 5.5: Artificial Analysis 지능 지수 43(max) 반영",
-        "ChatGPT: 무료·Go 일반 채팅의 GPT-6 Luna 순차 적용 진행 중(여러 매체), 계정별 시점은 확인 불가",
-        "벤치마크: AA 지능 지수 재확인(Haiku 5.5 추가). Arena 텍스트는 10월 보도 중 Opus 5.5 4위라는 정리가 있어 현재 순위를 확인 불가로 표시",
-        "새 SNS 후기 없음(교사 대상 후기 포함)",
-        "확인 불가: Gemini 무료 Flash-Lite의 정확한 버전, 무료 Claude의 노력 선택지 제공 여부, Arena 텍스트 현재 순위·한국어 순위, Plus의 GPT-6 Extra High 선택 가능 여부"
       ]
     }
   ]

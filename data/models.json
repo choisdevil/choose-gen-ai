@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T08:10:00+09:00",
+  "updatedAt": "2026-12-12T08:10:00+09:00",
   "effortLevels": [
     {
       "id": "low",
@@ -44,7 +44,7 @@
         "max": "모델 Opus 5.5, 노력 Max. 응답이 느리고 사용량을 많이 씁니다."
       },
       "verification": "official",
-      "lastVerified": "2026-12-11",
+      "lastVerified": "2026-12-12",
       "sources": [
         {
           "title": "Anthropic — Claude Opus 5.5",
@@ -84,7 +84,7 @@
         "max": "모델 Sonnet 5.5, 노력 Max. 선택지가 없으면 가장 높은 단계를 쓰세요."
       },
       "verification": "official",
-      "lastVerified": "2026-12-11",
+      "lastVerified": "2026-12-12",
       "sources": [
         {
           "title": "Anthropic — Claude Sonnet 5.5",
@@ -120,7 +120,7 @@
         "max": "모델 Fable 5.2, 노력 Max. 사용 크레딧·한도를 빨리 씁니다."
       },
       "verification": "official",
-      "lastVerified": "2026-12-11",
+      "lastVerified": "2026-12-12",
       "sources": [
         {
           "title": "Anthropic — Introducing Claude Fable 5.2 and Claude Mythos 5.2",
@@ -160,7 +160,7 @@
         "max": "모델 Fable 5.1, 노력 Max."
       },
       "verification": "official",
-      "lastVerified": "2026-12-11",
+      "lastVerified": "2026-12-12",
       "sources": [
         {
           "title": "Anthropic — Claude Fable 5.1",
@@ -192,7 +192,7 @@
         "max": "모델 Haiku 5.5, 노력 Max. 복잡한 결과물이 필요하면 Haiku보다 Sonnet 5.5·Opus 5.5가 알맞아요."
       },
       "verification": "official",
-      "lastVerified": "2026-12-11",
+      "lastVerified": "2026-12-12",
       "sources": [
         {
           "title": "Anthropic — Introducing Claude Haiku 5.5",
@@ -228,7 +228,7 @@
         "max": "생각 강도 Pro — Pro 요금제 전용(GPT-6 메뉴에서는 GPT-6 Pro=Astra). Plus라면 High를 쓰세요."
       },
       "verification": "search-summary",
-      "lastVerified": "2026-12-11",
+      "lastVerified": "2026-12-12",
       "sources": [
         {
           "title": "OpenAI — GPT-6 and Intelligent UI for everyone (2026-10-07)",
@@ -345,6 +345,50 @@
       ]
     },
     {
+      "id": "gpt-6-3-astra",
+      "name": "GPT-6.3 Astra (ChatGPT·Codex)",
+      "vendor": "OpenAI",
+      "product": "ChatGPT",
+      "url": "https://chatgpt.com",
+      "released": "2026-12-11",
+      "access": {
+        "free": false,
+        "plan": "ChatGPT Plus·Pro·Business·Enterprise·Edu와 Codex에 순차 적용(Free·Go는 발표 대상에 없음). Plus·Pro·Business는 GPT-6.2 Astra보다 Astra 사용량 3배"
+      },
+      "summary": "12월 11일 OpenAI가 공개한 GPT-6.2 Astra 후속 최상위 모델(OpenAI Developers X·CNBC·MacRumors·Fortune 보도). ChatGPT와 Codex의 Plus·Pro·Business·Enterprise·Edu 사용자에게 순차 제공되고, Plus·Pro·Business는 GPT-6.2 Astra 대비 포함 사용량이 3배. 오디오·영상을 직접 처리하고, 하루 단위로 오래 작업하는 ‘Persistent’ 모드가 있다는 보도(The Decoder). Artificial Analysis 지능 지수 64점(max)으로 Claude Fable 5.2(65)에 이어 2위(persistent 63, xhigh 62, high 61, medium 57, low 43), 과제당 비용은 약 $6.13으로 Fable 5.2($26.54)보다 낮음. GPT-6.2 Astra처럼 Work 모드에서만 고르는지, 일반 Chat 탭에도 나오는지는 확인 불가. GPT-6.2 Astra 종료 일정은 발표되지 않음.",
+      "effortGuide": {
+        "low": "ChatGPT 모델 메뉴에서 GPT-6.3 Astra 선택 → 추론 수준을 가장 낮은 단계로. (메뉴 위치·단계 이름은 계정마다 다를 수 있어요)",
+        "medium": "GPT-6.3 Astra → 추론 수준 중간(Medium).",
+        "high": "GPT-6.3 Astra → 추론 수준 높음(High).",
+        "xhigh": "GPT-6.3 Astra → 보이는 단계 중 높은 추론 수준. 높을수록 사용 한도를 빨리 씁니다.",
+        "max": "GPT-6.3 Astra → 가장 높은 추론 수준(긴 작업은 Persistent 모드가 있다는 보도). 한도를 빨리 쓰니 꼭 필요한 일에만."
+      },
+      "verification": "search-summary",
+      "lastVerified": "2026-12-12",
+      "sources": [
+        {
+          "title": "OpenAI Developers (X) — GPT-6.3 Astra 제공 범위 (2026-12-11)",
+          "url": "https://x.com/OpenAIDevs/status/2131467956077142476"
+        },
+        {
+          "title": "CNBC — OpenAI announces GPT-6.3 Astra (2026-12-11)",
+          "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html"
+        },
+        {
+          "title": "MacRumors — GPT-6.3 Astra 출시",
+          "url": "https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra/"
+        },
+        {
+          "title": "The Decoder — 오디오·영상 처리, Persistent 모드",
+          "url": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/"
+        },
+        {
+          "title": "Artificial Analysis — GPT-6.3 Astra",
+          "url": "https://artificialanalysis.ai/models/gpt-6-3-astra"
+        }
+      ]
+    },
+    {
       "id": "gpt-6-2-astra-work",
       "name": "GPT-6.2 Astra (ChatGPT Work)",
       "vendor": "OpenAI",
@@ -364,7 +408,7 @@
         "max": "Work 모드 → 모델 GPT-6.2 Astra → 가장 높은 추론 수준. 한도를 빨리 쓰니 꼭 필요한 일에만."
       },
       "verification": "search-summary",
-      "lastVerified": "2026-12-11",
+      "lastVerified": "2026-12-12",
       "sources": [
         {
           "title": "OpenAI — Introducing GPT-6.2 Astra and Sol",
@@ -412,7 +456,7 @@
         "max": "Work 모드 → 모델 GPT-6.2 Sol → 가장 높은 추론 수준. 더 어려운 작업이면 같은 Work 모드에서 GPT-6.2 Astra를 고르세요."
       },
       "verification": "search-summary",
-      "lastVerified": "2026-12-11",
+      "lastVerified": "2026-12-12",
       "sources": [
         {
           "title": "OpenAI — Introducing GPT-6.2 Astra and Sol",
@@ -496,7 +540,7 @@
         "max": "Work 모드 → GPT-6 Astra → 추론 수준 높음(Higher, 최고 단계). 한도를 빨리 쓰니 꼭 필요한 일에만."
       },
       "verification": "search-summary",
-      "lastVerified": "2026-12-11",
+      "lastVerified": "2026-12-12",
       "sources": [
         {
           "title": "OpenAI — GPT-6 Astra",
@@ -704,7 +748,7 @@
         "max": "모델 4 Carbon, 보이는 가장 높은 노력 단계. 단계 구성은 확인 불가."
       },
       "verification": "search-summary",
-      "lastVerified": "2026-12-11",
+      "lastVerified": "2026-12-12",
       "sources": [
         {
           "title": "9to5Google — Gemini 4 Carbon rolling out to Gemini app for AI Ultra (2026-11-10)",
@@ -744,7 +788,7 @@
         "max": "모델 4 Neon → Extra High가 가장 높은 단계예요(별도 max 없음). AI Ultra라면 Gemini 4 Carbon(가장 복잡한 작업)도 고를 수 있어요."
       },
       "verification": "search-summary",
-      "lastVerified": "2026-12-11",
+      "lastVerified": "2026-12-12",
       "sources": [
         {
           "title": "Google — Introducing Gemini 4 Neon",
@@ -796,7 +840,7 @@
         "max": "AI Pro 이상이면 Gemini 4 Neon(가장 높은 사고 단계), AI Ultra라면 Gemini 4 Carbon을 고르세요."
       },
       "verification": "search-summary",
-      "lastVerified": "2026-12-11",
+      "lastVerified": "2026-12-12",
       "sources": [
         {
           "title": "Google — Introducing Gemini 4 Hydrogen (2026-11-12)",
@@ -912,7 +956,7 @@
         "max": "노력 설정은 없어요. 원하는 구도·글자·스타일을 구체적으로 적으세요."
       },
       "verification": "search-summary",
-      "lastVerified": "2026-12-11",
+      "lastVerified": "2026-12-12",
       "sources": [
         {
           "title": "Google — Nano Banana 3 (2026-12-08)",
