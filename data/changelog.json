@@ -1,6 +1,19 @@
 {
   "entries": [
     {
+      "date": "2026-12-14",
+      "summary": "모델·추천 유지, GPT-6.3 Astra Persistent 모드 설명 정정 (22개 출처 확인)",
+      "changes": [
+        "GPT-6.3 Astra: OpenAI 도움말로 ‘일반 Chat이 아닌 Work·Codex 모델 목록에서 선택, Power 조절이 보이면 Advanced’ 재확인. Persistent 모드는 OpenAI 발표상 Codex·Responses API용이라는 보도(TestingCatalog)에 따라 ChatGPT 안내 문구를 고침",
+        "Claude: 공식 페이지 4곳 직접 확인 — 요금제·Fable 5.2·Haiku 5.5 수치 변동 없음, 뉴스룸에 12월 12~14일 새 글 없음",
+        "AA 재확인: Fable 5.2 65, GPT-6.3 Astra 64(2위, AA 12월 11일 글·v5.0.2), GPT-6.2 Astra 62, Gemini 4 Neon 61(xhigh — AA 12월 11일 글 일부 인용은 62로 엇갈림), Carbon 60, Opus 5.5 59, GPT-6.2 Sol 57, Hydrogen 54(xhigh). Arena 텍스트: Carbon 1526·Argon 1521·Neon 1518",
+        "2027학년도 수능 LLM 풀이: GPT-6.2 Astra·Neon 450, GPT-6.2 Sol·Argon 449.6, Claude Fable 5.2·Opus 5.5 449.3, GPT-6.1 Terra 445.8, K-엑사원 2.5 414.7 재확인. 2026 수능: GPT-6 Astra 450(Korea Times). GPT-5.6 Sol 12월 23일 종료 예정 재확인",
+        "Gemini Notebook: Gemini 4 업그레이드(구독자 우선)·웹 검색 끄기 스위치(전체) 재확인. 기타(모델 변경 아님): Gemini Live 화면 개편으로 말하면서 입력 가능(12월 12일 9to5Google)",
+        "SNS 후기: 새로 반영한 공개 후기 없음",
+        "확인 불가: ChatGPT 추론 메뉴의 Persistent 표시 여부, Gemini Notebook 무료 사용자 채팅의 Gemini 4 적용 여부, GPT-6.2 Astra 종료 일정, 맞춤형 GPT 실제 종료 여부, Nano Banana 3 무료 하루 한도·만 18세 미만 사용 가능 여부, GPT-6.2 Sol Chat 탭 추론 단계 메뉴 이름, Neon 앱 사용 한도, Sonnet 5.5 AA 점수, Hydrogen 앱 노력 단계, Carbon 노력 단계·한도, Fable 5.2·GPT-6.2 Arena 순위, Images 2.6 무료 한도, 2027 수능 대시보드 원문(접속 차단)"
+      ]
+    },
+    {
       "date": "2026-12-13",
       "summary": "GPT-6.3 Astra 사용 위치(Work·Codex) 확정, NotebookLM → Gemini Notebook 이름 반영 (24개 출처 확인)",
       "changes": [
@@ -721,18 +734,6 @@
         "SNS 후기: 게시 7일이 지난 X 1건 삭제, 새 공개 후기 없음",
         "참고: ChatGPT의 GPT-5.5 종료 예정일(10월 14일)이 다가와 GPT-5.6 Sol의 Instant 안내가 바뀔 수 있음 — 종료 후 갱신에서 확인",
         "확인 불가: Arena 텍스트 현재 순위·한국어 순위, Haiku 5.5 재측정 점수, Gemini 무료 Auto의 정확한 모델 버전"
-      ]
-    },
-    {
-      "date": "2026-10-11",
-      "summary": "일일 갱신 — 모델 추가·삭제 없음, Gemini 무료 Auto 전환·평가원 가이드라인 반영 (출처 약 12건 확인)",
-      "changes": [
-        "Gemini: 10월 9일부터 무료 사용자는 모델 선택 없이 Auto만 사용(대부분 Flash-Lite, 어려운 질문은 Flash·Pro로 넘어갈 수 있음), 기존 Extended 대신 노력 Low·Medium·High 단계 순차 적용(9to5Google 보도) — Gemini Flash·3.1 Pro 노력 안내 수정",
-        "지침 추가: 한국교육과정평가원 '교사의 수업·평가 지원을 위한 생성형 AI 활용 가이드라인'(10월 7일 보도, 교사 63% 활용·5대 윤리 원칙·평가의 최종 판단은 교사) — 원문 대신 보도(에듀프레스)로 확인",
-        "Opus 5.5: Arena 텍스트는 10월 초 Gemini 4 Argon 1위·Opus 5.5 2위권으로 정리한 2차 자료가 2곳이라, 모델 설명과 수업 설계 추천 이유에서 'Arena 1위' 표현을 빼고 AA 지능 지수 1위(58)만 근거로 남김(추천은 유지)",
-        "벤치마크: AA 지능 지수 재확인(Gemini 3.8 Flash 41 추가), 수능 풀이 보도 재확인(Astra 450점, 다른 모델 점수는 미확정 유지)",
-        "SNS 후기: 새 공개 후기 없음. 교사 대상 모델별 후기는 찾지 못함",
-        "확인 불가: Arena 텍스트 원문 순위, 평가원 가이드라인 원문 파일, Gemini 무료 Auto의 정확한 모델 버전, AI Plus 사용자 적용 날짜"
       ]
     }
   ]
