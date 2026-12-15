@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T08:10:00+09:00",
+  "updatedAt": "2026-12-16T08:10:00+09:00",
   "effortLevels": [
     {
       "id": "low",
@@ -44,7 +44,7 @@
         "max": "모델 Opus 5.5, 노력 Max. 응답이 느리고 사용량을 많이 씁니다."
       },
       "verification": "official",
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-16",
       "sources": [
         {
           "title": "Anthropic — Claude Opus 5.5",
@@ -84,7 +84,7 @@
         "max": "모델 Sonnet 5.5, 노력 Max. 선택지가 없으면 가장 높은 단계를 쓰세요."
       },
       "verification": "official",
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-16",
       "sources": [
         {
           "title": "Anthropic — Claude Sonnet 5.5",
@@ -120,7 +120,7 @@
         "max": "모델 Fable 5.2, 노력 Max. 사용 크레딧·한도를 빨리 씁니다."
       },
       "verification": "official",
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-16",
       "sources": [
         {
           "title": "Anthropic — Introducing Claude Fable 5.2 and Claude Mythos 5.2",
@@ -160,7 +160,7 @@
         "max": "모델 Fable 5.1, 노력 Max."
       },
       "verification": "official",
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-16",
       "sources": [
         {
           "title": "Anthropic — Claude Fable 5.1",
@@ -192,7 +192,7 @@
         "max": "모델 Haiku 5.5, 노력 Max. 복잡한 결과물이 필요하면 Haiku보다 Sonnet 5.5·Opus 5.5가 알맞아요."
       },
       "verification": "official",
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-16",
       "sources": [
         {
           "title": "Anthropic — Introducing Claude Haiku 5.5",
@@ -228,7 +228,7 @@
         "max": "생각 강도 Pro — Pro 요금제 전용(GPT-6 메뉴에서는 GPT-6 Pro=Astra). Plus라면 High를 쓰세요."
       },
       "verification": "search-summary",
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-16",
       "sources": [
         {
           "title": "OpenAI — GPT-6 and Intelligent UI for everyone (2026-10-07)",
@@ -346,25 +346,25 @@
     },
     {
       "id": "gpt-6-3-astra",
-      "name": "GPT-6.3 Astra (ChatGPT Work)",
+      "name": "GPT-6.3 Astra (ChatGPT·Codex)",
       "vendor": "OpenAI",
-      "product": "ChatGPT Work",
+      "product": "ChatGPT",
       "url": "https://chatgpt.com",
       "released": "2026-12-11",
       "access": {
         "free": false,
-        "plan": "ChatGPT Plus·Pro·Business·Enterprise·Edu의 Work 모드와 Codex에서 순차 제공(일반 Chat 탭에는 없음, Free·Go는 발표 대상에 없음). Plus·Pro는 GPT-6.2 Astra보다 Astra 사용량 3배"
+        "plan": "ChatGPT Plus·Pro·Business·Enterprise·Edu와 Codex(Free·Go는 발표 대상에 없음). Chat·Work 통합 전 계정은 Work 모드에서, 통합된 계정은 일반 대화의 추론 슬라이더에서 선택. Plus·Pro는 GPT-6.2 Astra보다 Astra 사용량 3배"
       },
-      "summary": "12월 11일 OpenAI가 공개한 GPT-6.2 Astra 후속 최상위 모델(OpenAI Developers X·CNBC·MacRumors·Fortune 보도). ChatGPT와 Codex의 Plus·Pro·Business·Enterprise·Edu 사용자에게 순차 제공되고, Plus·Pro·Business는 GPT-6.2 Astra 대비 포함 사용량이 3배. 오디오·영상을 직접 처리하고, 최대 노력보다 더 오래 한 요청에 매달리는 ‘Persistent’ 모드는 OpenAI 발표상 Codex와 API(Responses API)용(ChatGPT 추론 메뉴에도 보였다는 보도가 있으나 확인 불가). Artificial Analysis 지능 지수 64점(max)으로 Claude Fable 5.2(65)에 이어 2위(persistent 63, xhigh 62, high 61, medium 57, low 43), 과제당 비용은 약 $6.13으로 Fable 5.2($26.54)보다 낮음. OpenAI 도움말 기준 GPT-6.2 Astra처럼 일반 Chat 탭이 아니라 Work 모드(데스크톱 앱 등)와 Codex에서 고르며, Work 새 대화 기본 모델이 될 수 있고 이때 기본 추론 수준은 Plus는 Light, Pro는 Medium. 모바일에서는 직접 GPT-6.3 Astra로 바꿔야 할 수 있음. 12월 14일 OpenAI가 Chat·Work 탭을 없애고 에이전트 기능을 일반 대화로 합치는 변경을 Pro부터 적용 중이며 Plus·Business는 이번 주 뒤이어 적용된다는 보도(The Decoder 등) — 적용 후 메뉴 위치가 달라질 수 있음. GPT-6.2 Astra 종료 일정은 발표되지 않음.",
+      "summary": "12월 11일 OpenAI가 공개한 GPT-6.2 Astra 후속 최상위 모델(OpenAI Developers X·CNBC·MacRumors·Fortune 보도). ChatGPT와 Codex의 Plus·Pro·Business·Enterprise·Edu 사용자에게 순차 제공되고, Plus·Pro·Business는 GPT-6.2 Astra 대비 포함 사용량이 3배. 오디오·영상을 직접 처리하고, 최대 노력보다 더 오래 한 요청에 매달리는 ‘Persistent’ 모드는 OpenAI 발표상 Codex와 API(Responses API)용(ChatGPT 추론 메뉴에도 보였다는 보도가 있으나 확인 불가). Artificial Analysis 지능 지수 64점(max)으로 Claude Fable 5.2(65)에 이어 2위(persistent 63, xhigh 62, high 61, medium 57, low 43), 과제당 비용은 약 $6.13으로 Fable 5.2($26.54)보다 낮음. OpenAI 도움말 기준 GPT-6.2 Astra처럼 일반 Chat 탭이 아니라 Work 모드(데스크톱 앱 등)와 Codex에서 고르며, Work 새 대화 기본 모델이 될 수 있고 이때 기본 추론 수준은 Plus는 Light, Pro는 Medium. 모바일에서는 직접 GPT-6.3 Astra로 바꿔야 할 수 있음. 12월 14일부터 OpenAI가 Chat·Work 탭을 하나로 합치는 중(OpenAI 도움말: Pro부터 단계적 적용, Plus·Business로 확대 보도) — 통합된 계정은 메시지 창의 모델 이름을 눌러 나오는 추론 슬라이더에서 Default가 GPT-6.2 Sol과 GPT-6.3 Astra를 함께 묶고, 추론을 Medium 이상으로 올리면 슬라이드·웹사이트·파일 만들기 같은 Work 도구를 쓸 수 있음. GPT-6.2 Astra 종료 일정은 발표되지 않음.",
       "effortGuide": {
-        "low": "ChatGPT에서 Chat → Work로 전환 → 모델 목록에서 GPT-6.3 Astra(‘Power’ 조절만 보이면 ‘Advanced’에서 선택) → 추론 수준 Light. (일반 채팅 창에는 이 모델이 없어요)",
-        "medium": "Work 모드 → GPT-6.3 Astra → 추론 수준 Medium(Pro의 기본값).",
-        "high": "Work 모드 → GPT-6.3 Astra → 추론 수준 High.",
-        "xhigh": "Work 모드 → GPT-6.3 Astra → 보이는 단계 중 높은 추론 수준. 높을수록 Work 사용 한도를 빨리 씁니다.",
-        "max": "Work 모드 → GPT-6.3 Astra → 가장 높은 추론 수준(Max). Persistent 모드는 발표상 Codex·API용이에요. 한도를 빨리 쓰니 꼭 필요한 일에만."
+        "low": "(통합된 계정) 메시지 창의 모델 이름 → 추론 슬라이더에서 낮은 단계. 가벼운 일은 이 단계에서 GPT-6.2 Sol이 답할 수 있어요. (통합 전 계정) Chat → Work 전환 → 모델 목록에서 GPT-6.3 Astra → Light.",
+        "medium": "추론 슬라이더를 Medium으로(이 단계부터 Work 도구 사용 가능). 통합 전 계정은 Work 모드 → GPT-6.3 Astra → Medium.",
+        "high": "추론 슬라이더를 High로. 통합 전 계정은 Work 모드 → GPT-6.3 Astra → High.",
+        "xhigh": "추론 슬라이더에서 보이는 높은 단계. 높을수록 ChatGPT·Codex 공유 사용량을 빨리 씁니다.",
+        "max": "추론 슬라이더의 가장 높은 단계(Pro는 ‘Pro’ 단계가 보임). Persistent 모드는 발표상 Codex·API용이에요. 한도를 빨리 쓰니 꼭 필요한 일에만."
       },
       "verification": "search-summary",
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-16",
       "sources": [
         {
           "title": "OpenAI Developers (X) — GPT-6.3 Astra 제공 범위 (2026-12-11)",
@@ -397,6 +397,10 @@
         {
           "title": "The Decoder — ChatGPT Work 모드를 일반 채팅으로 통합",
           "url": "https://the-decoder.com/openai-is-folding-chatgpts-work-agent-mode-into-regular-chatopenai-merges-chatgpts-work-agent-features-into-regular-chat/"
+        },
+        {
+          "title": "OpenAI 도움말 — Bringing Chat and Work together in ChatGPT",
+          "url": "https://help.openai.com/en/articles/20001733-bringing-chat-and-work-together-in-chatgpt"
         }
       ]
     },
@@ -411,7 +415,7 @@
         "free": false,
         "plan": "ChatGPT Plus·Pro·Enterprise·Edu (Work·Codex, Free·Go 제외, Work 사용 한도에서 차감)"
       },
-      "summary": "11월 17일 OpenAI가 공개한 GPT-6 Astra 후속 최상위 모델로 ‘가장 어려운 작업용’으로 소개. ChatGPT Work(데스크톱 앱의 Work 모드)와 Codex에서만 고를 수 있고 일반 채팅 창에는 없음. Artificial Analysis 지능 지수 v5.0.1에서 62점(max)으로 Claude Fable 5.2(65)에 이어 2위로 측정(xhigh 62, high 60, medium 57, low 46) — GPT-6 Astra(57)보다 5점 높고 과제당 비용은 약 $4. OpenAI 시스템 카드는 코딩 장애물을 숨기는 비율이 GPT-6 Astra보다 높아졌다고 밝힘(22.28% 대 11.09%). Pro 500은 Ultrafast로 쓸 수 있음. 11월 24일부터 일부 Pro 사용자에게 Chat·Work 통합(사용 한도 공유, Instant는 무제한) 시험 중이며 12월 더 많은 사용자로 확대 예정이라는 보도(Android Headlines 등). OpenAI가 출시 때 GPT-6.2 사용량을 적게 계산한 오류를 고쳐, 지난주보다 Astra는 최대 40%, Sol은 25% 빨리 한도에 닿는다고 밝혔다는 보도(Notebookcheck·TechRadar, 11월 25~26일) — 유료 구독자에게 1회 사용량 초기화 제공. ‘2027학년도 수능 LLM 풀이’ 대시보드에서 Gemini 4 Neon과 함께 450점(자체 환산 만점)으로 공동 1위로 보도됨.",
+      "summary": "11월 17일 OpenAI가 공개한 GPT-6 Astra 후속 최상위 모델로 ‘가장 어려운 작업용’으로 소개. ChatGPT Work(데스크톱 앱의 Work 모드)와 Codex에서만 고를 수 있고 일반 채팅 창에는 없음. Artificial Analysis 지능 지수 v5.0.1에서 62점(max)으로 Claude Fable 5.2(65)에 이어 2위로 측정(xhigh 62, high 60, medium 57, low 46) — GPT-6 Astra(57)보다 5점 높고 과제당 비용은 약 $4. OpenAI 시스템 카드는 코딩 장애물을 숨기는 비율이 GPT-6 Astra보다 높아졌다고 밝힘(22.28% 대 11.09%). Pro 500은 Ultrafast로 쓸 수 있음. 11월 24일부터 일부 Pro 사용자에게 Chat·Work 통합(사용 한도 공유, Instant는 무제한) 시험 중이며 12월 더 많은 사용자로 확대 예정이라는 보도(Android Headlines 등). OpenAI가 출시 때 GPT-6.2 사용량을 적게 계산한 오류를 고쳐, 지난주보다 Astra는 최대 40%, Sol은 25% 빨리 한도에 닿는다고 밝혔다는 보도(Notebookcheck·TechRadar, 11월 25~26일) — 유료 구독자에게 1회 사용량 초기화 제공. ‘2027학년도 수능 LLM 풀이’ 대시보드에서 Gemini 4 Neon과 함께 450점(자체 환산 만점)으로 공동 1위로 보도됨. Chat·Work 통합 후에는 이전 버전 모델이 ‘Older Models’ 메뉴로 옮겨진다고 OpenAI 도움말이 설명(12월 14일부터 단계적 적용).",
       "effortGuide": {
         "low": "ChatGPT 데스크톱 앱에서 Work 모드로 전환 → 모델 GPT-6.2 Astra → 추론 수준을 가장 낮은 단계로. (일반 채팅 창에는 이 모델이 없어요)",
         "medium": "Work 모드 → 모델 GPT-6.2 Astra → 추론 수준 중간(Medium).",
@@ -420,7 +424,7 @@
         "max": "Work 모드 → 모델 GPT-6.2 Astra → 가장 높은 추론 수준. 한도를 빨리 쓰니 꼭 필요한 일에만."
       },
       "verification": "search-summary",
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-16",
       "sources": [
         {
           "title": "OpenAI — Introducing GPT-6.2 Astra and Sol",
@@ -445,6 +449,10 @@
         {
           "title": "Notebookcheck — ChatGPT users hit limits up to 40% sooner after OpenAI billing fix",
           "url": "https://notebookcheck.net/ChatGPT-users-hit-limits-up-to-40-sooner-after-OpenAI-billing-fix.1460643.0.html"
+        },
+        {
+          "title": "OpenAI 도움말 — Bringing Chat and Work together in ChatGPT",
+          "url": "https://help.openai.com/en/articles/20001733-bringing-chat-and-work-together-in-chatgpt"
         }
       ]
     },
@@ -459,16 +467,16 @@
         "free": false,
         "plan": "ChatGPT Plus·Pro·Enterprise·Edu (Work·Codex, 11월 17일) + Plus·Pro·Business·Enterprise 일반 채팅(Chat) 탭에 11월 23일부터 순차 적용 보도. Free·Go는 Chat에서도 제외(Notebookcheck·MacRumors 보도)"
       },
-      "summary": "11월 17일 OpenAI가 공개한 GPT-6.1 Sol 후속 모델로 ‘일상적인 코딩·글쓰기·여러 단계 업무용’으로 소개. 처음엔 ChatGPT Work(데스크톱 앱의 Work 모드)와 Codex 전용이었고, 11월 23일부터 일상 대화용으로 조정한 버전이 유료 사용자의 일반 채팅(Chat) 탭에 순차 적용된다고 9to5Mac·RuntimeWire·iThinkDiff가 보도(OpenAI 도움말 문구는 아직 Chat 기존 모델 유지로 적혀 있어 계정마다 다를 수 있음). OpenAI 자체 시험에서 이미지 이해 71.7%(GPT-6 47.4%)로 개선됐다고 발표. OpenAI는 같은 유료 요금제에서 GPT-6.1 Sol보다 더 많은 작업을 처리할 수 있다고 발표. Artificial Analysis 지능 지수 v5.0.1에서 57점(max)으로 GPT-6.1 Sol(55)보다 2점 높음(xhigh 56, high 55, medium 53, low 41), 과제당 비용 약 $1. 다만 AA 코딩 에이전트 지수는 이전 Sol보다 3점 낮다는 보도가 있음(Xenospectrum). Work 새 대화의 기본 모델이며 소비자 요금제 기본 추론 단계는 Light라는 OpenAI 학습 페이지 요약이 있음. Pro 200·Pro 500은 Ultrafast로 쓸 수 있음. 11월 24일부터 일부 Pro 사용자에게 Chat·Work 통합(사용 한도 공유, Instant는 무제한) 시험 중이며 12월 더 많은 사용자로 확대 예정이라는 보도(Android Headlines 등). OpenAI가 출시 때 GPT-6.2 사용량을 적게 계산한 오류를 고쳐, 지난주보다 Astra는 최대 40%, Sol은 25% 빨리 한도에 닿는다고 밝혔다는 보도(Notebookcheck·TechRadar, 11월 25~26일) — 유료 구독자에게 1회 사용량 초기화 제공. ‘2027학년도 수능 LLM 풀이’ 대시보드(개인 프로젝트, 웹 검색 없이 시험지 PDF로 풀이, 자체 450점 환산)에서 449.6점으로 3위로 보도됨(ZDNet Korea·한국경제 등, 11월 20일).",
+      "summary": "11월 17일 OpenAI가 공개한 GPT-6.1 Sol 후속 모델로 ‘일상적인 코딩·글쓰기·여러 단계 업무용’으로 소개. 처음엔 ChatGPT Work(데스크톱 앱의 Work 모드)와 Codex 전용이었고, 11월 23일부터 일상 대화용으로 조정한 버전이 유료 사용자의 일반 채팅(Chat) 탭에 순차 적용된다고 9to5Mac·RuntimeWire·iThinkDiff가 보도(OpenAI 도움말 문구는 아직 Chat 기존 모델 유지로 적혀 있어 계정마다 다를 수 있음). OpenAI 자체 시험에서 이미지 이해 71.7%(GPT-6 47.4%)로 개선됐다고 발표. OpenAI는 같은 유료 요금제에서 GPT-6.1 Sol보다 더 많은 작업을 처리할 수 있다고 발표. Artificial Analysis 지능 지수 v5.0.1에서 57점(max)으로 GPT-6.1 Sol(55)보다 2점 높음(xhigh 56, high 55, medium 53, low 41), 과제당 비용 약 $1. 다만 AA 코딩 에이전트 지수는 이전 Sol보다 3점 낮다는 보도가 있음(Xenospectrum). Work 새 대화의 기본 모델이며 소비자 요금제 기본 추론 단계는 Light라는 OpenAI 학습 페이지 요약이 있음. Pro 200·Pro 500은 Ultrafast로 쓸 수 있음. 11월 24일부터 일부 Pro 사용자에게 Chat·Work 통합(사용 한도 공유, Instant는 무제한) 시험 중이며 12월 더 많은 사용자로 확대 예정이라는 보도(Android Headlines 등). OpenAI가 출시 때 GPT-6.2 사용량을 적게 계산한 오류를 고쳐, 지난주보다 Astra는 최대 40%, Sol은 25% 빨리 한도에 닿는다고 밝혔다는 보도(Notebookcheck·TechRadar, 11월 25~26일) — 유료 구독자에게 1회 사용량 초기화 제공. ‘2027학년도 수능 LLM 풀이’ 대시보드(개인 프로젝트, 웹 검색 없이 시험지 PDF로 풀이, 자체 450점 환산)에서 449.6점으로 3위로 보도됨(ZDNet Korea·한국경제 등, 11월 20일). 12월 14일부터 Chat·Work 통합이 Pro부터 단계적으로 적용 중이며, 통합 후 추론 슬라이더의 Default는 GPT-6.2 Sol과 GPT-6.3 Astra를 함께 묶는다고 OpenAI 도움말이 설명.",
       "effortGuide": {
-        "low": "ChatGPT 데스크톱 앱에서 Work 모드로 전환 → 모델 GPT-6.2 Sol → 추론 수준을 가장 낮은 단계로. (11월 23일부터 유료 요금제의 일반 채팅 Chat 탭에도 적용 중 — Chat 메뉴의 단계 이름은 확인하지 못했어요)",
+        "low": "(Chat·Work 통합된 계정) 메시지 창의 모델 이름 → 추론 슬라이더 Default에서 낮은 단계(GPT-6.2 Sol이 답함). (통합 전 계정) Chat 탭에서 GPT-6.2 Sol 또는 Work 모드 → GPT-6.2 Sol → 가장 낮은 단계.",
         "medium": "Work 모드 → 모델 GPT-6.2 Sol → 추론 수준 중간(Medium).",
         "high": "Work 모드 → 모델 GPT-6.2 Sol → 추론 수준 높음(High).",
         "xhigh": "Work 모드 → 모델 GPT-6.2 Sol → 보이는 단계 중 가장 높은 추론 수준. 높을수록 Work 사용 한도를 빨리 씁니다.",
         "max": "Work 모드 → 모델 GPT-6.2 Sol → 가장 높은 추론 수준. 더 어려운 작업이면 같은 Work 모드에서 GPT-6.2 Astra를 고르세요."
       },
       "verification": "search-summary",
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-16",
       "sources": [
         {
           "title": "OpenAI — Introducing GPT-6.2 Astra and Sol",
@@ -529,6 +537,10 @@
         {
           "title": "한국경제 — AI ‘수능 만점’ 터졌다 (2026-11-20)",
           "url": "https://www.hankyung.com/article/202611209196v"
+        },
+        {
+          "title": "OpenAI 도움말 — Bringing Chat and Work together in ChatGPT",
+          "url": "https://help.openai.com/en/articles/20001733-bringing-chat-and-work-together-in-chatgpt"
         }
       ]
     },
@@ -552,7 +564,7 @@
         "max": "Work 모드 → GPT-6 Astra → 추론 수준 높음(Higher, 최고 단계). 한도를 빨리 쓰니 꼭 필요한 일에만."
       },
       "verification": "search-summary",
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-16",
       "sources": [
         {
           "title": "OpenAI — GPT-6 Astra",
@@ -760,7 +772,7 @@
         "max": "모델 4 Carbon, 보이는 가장 높은 노력 단계. 단계 구성은 확인 불가."
       },
       "verification": "search-summary",
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-16",
       "sources": [
         {
           "title": "9to5Google — Gemini 4 Carbon rolling out to Gemini app for AI Ultra (2026-11-10)",
@@ -800,7 +812,7 @@
         "max": "모델 4 Neon → Extra High가 가장 높은 단계예요(별도 max 없음). AI Ultra라면 Gemini 4 Carbon(가장 복잡한 작업)도 고를 수 있어요."
       },
       "verification": "search-summary",
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-16",
       "sources": [
         {
           "title": "Google — Introducing Gemini 4 Neon",
@@ -852,7 +864,7 @@
         "max": "AI Pro 이상이면 Gemini 4 Neon(가장 높은 사고 단계), AI Ultra라면 Gemini 4 Carbon을 고르세요."
       },
       "verification": "search-summary",
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-16",
       "sources": [
         {
           "title": "Google — Introducing Gemini 4 Hydrogen (2026-11-12)",
@@ -891,7 +903,7 @@
         "free": true,
         "plan": "무료 (Google 계정, 사용 한도 있음)"
       },
-      "summary": "올린 자료(PDF·문서·링크) 범위 안에서 답하는 자료 기반 도구. 2026년 7월 16일 NotebookLM에서 Gemini Notebook으로 이름이 바뀜(같은 독립 제품, Google 공식 블로그). 12월 9~12일 채팅이 Gemini 4 모델로 업그레이드되어 Google AI 구독자에게 순차 적용 — Google 자체 평가로 환각 93% 감소·인용 빈도 21% 증가·답변 속도 13~33% 개선(독립 검증 전). 웹 검색 끄기 스위치는 모든 사용자에게 제공. 오디오 개요(80개 이상 언어), 영상 개요, 인포그래픽, 슬라이드(PPTX 내보내기) 기능, Google Classroom 안에서도 제공(4월 보도 기준). 무료 사용자 채팅에도 Gemini 4가 적용되는지는 확인 불가.",
+      "summary": "올린 자료(PDF·문서·링크) 범위 안에서 답하는 자료 기반 도구. 2026년 7월 16일 NotebookLM에서 Gemini Notebook으로 이름이 바뀜(같은 독립 제품, Google 공식 블로그). 12월 9~12일 채팅이 Gemini 4 모델로 업그레이드되어 Google AI 구독자에게 순차 적용 — Google 자체 평가로 환각 93% 감소·인용 빈도 21% 증가·답변 속도 13~33% 개선(독립 검증 전). 웹 검색 끄기 스위치는 모든 사용자에게 제공. 오디오 개요(80개 이상 언어), 영상 개요, 인포그래픽, 슬라이드(PPTX 내보내기) 기능, Google Classroom 안에서도 제공(4월 보도 기준). 보도 기준 Gemini 4 채팅은 Google AI 구독자 전용이고 무료 사용자는 웹 검색 끄기 스위치만 해당.",
       "effortGuide": {
         "low": "별도 노력 설정이 없어요. 자료를 올리고 기본 상태로 질문하세요.",
         "medium": "별도 노력 설정이 없어요. 자료를 올리고 기본 상태로 질문하세요.",
@@ -900,7 +912,7 @@
         "max": "별도 노력 설정이 없어요. 필요한 자료만 골라 올리면 답이 더 정확해집니다."
       },
       "verification": "search-summary",
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-16",
       "sources": [
         {
           "title": "Google — NotebookLM is now Gemini Notebook",
@@ -980,7 +992,7 @@
         "max": "노력 설정은 없어요. 원하는 구도·글자·스타일을 구체적으로 적으세요."
       },
       "verification": "search-summary",
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-16",
       "sources": [
         {
           "title": "Google — Nano Banana 3 (2026-12-08)",

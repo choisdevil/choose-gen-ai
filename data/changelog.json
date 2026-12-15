@@ -1,6 +1,20 @@
 {
   "entries": [
     {
+      "date": "2026-12-16",
+      "summary": "모델·추천 유지, ChatGPT Chat·Work 통합에 맞춰 사용 안내 갱신 (24개 출처 확인)",
+      "changes": [
+        "ChatGPT: OpenAI 도움말 ‘Bringing Chat and Work together’로 Chat·Work 탭 통합 확인 — Pro부터 단계적 적용(Plus·Business 확대 보도, Enterprise는 수주 내). 통합 후 추론 슬라이더 Default가 GPT-6.2 Sol·GPT-6.3 Astra를 묶고, Medium 이상에서 Work 도구 사용, 이전 모델은 ‘Older Models’ 메뉴. GPT-6.3 Astra 이름을 ‘(ChatGPT·Codex)’로 바꾸고 GPT-6.3 Astra·GPT-6.2 Sol 사용 안내를 통합 전/후로 나눠 적음, 대안 추천 문구 2곳 수정",
+        "Gemini Notebook: Gemini 4 채팅은 구독자 전용, 무료는 웹 검색 끄기 스위치만 해당한다는 보도로 ‘확인 불가’ 정리",
+        "Claude: 공식 페이지 4곳 직접 확인 — 요금제·Fable 5.2·Haiku 5.5 수치 변동 없음. 뉴스룸 새 글 2건(12월 15일: 러시아 관련 기만적 채용 작전에서의 Claude 악용 차단, 독립 평가자 배치 정책 원칙) — 모델 변경 아님",
+        "AA 재확인: Fable 5.2 65, GPT-6.3 Astra 64(2위), GPT-6.2 Astra 62, Gemini 4 Neon 61(xhigh), Carbon 60, Opus 5.5 59, GPT-6.2 Sol 57, Hydrogen 54(xhigh). Arena 텍스트: Carbon 1526·Neon 1518(Arena Neon 페이지)",
+        "2027학년도 수능 LLM 풀이: GPT-6.2 Astra·Neon 450, GPT-6.2 Sol·Argon 449.6, Claude Fable 5.2·Opus 5.5 449.3, GPT-6.1 Terra 445.8, K-엑사원 2.5 414.7 재확인. 2026 수능: GPT-6 Astra 450(Korea Times). GPT-5.6 Sol 12월 23일 종료 예정 재확인",
+        "기타(모델 변경 아님): Google Gemini Decision 2(API·기업용 의사결정 모델, 12월 15일), 개인용 Gemini agent 한국 포함 무료 출시 재확인; OpenAI Skydive(Mac 음성 조작, Pro) 재확인",
+        "SNS 후기: 새로 반영한 공개 후기 없음",
+        "확인 불가: Plus 계정의 Chat·Work 통합 적용 완료 시점과 Plus 추론 슬라이더 단계 이름(‘Light’ 표기는 출처마다 엇갈림), ChatGPT 추론 메뉴의 Persistent 표시 여부, GPT-6.2 Astra 종료 일정, 맞춤형 GPT 실제 종료 여부, Nano Banana 3 무료 하루 한도·만 18세 미만 사용 가능 여부, Neon 앱 사용 한도, Sonnet 5.5 AA 점수, Hydrogen 앱 노력 단계, Carbon 노력 단계·한도, Fable 5.2·GPT-6.2 Arena 순위, Images 2.6 무료 한도, 2027 수능 대시보드 원문(접속 차단)"
+      ]
+    },
+    {
       "date": "2026-12-15",
       "summary": "모델·추천 유지, ChatGPT Chat·Work 통합 확대 소식 반영 (22개 출처 확인)",
       "changes": [
@@ -724,17 +738,6 @@
         "Claude: Anthropic 뉴스룸 직접 확인 — 10월 8일 이후 새 모델·앱 변경 없음",
         "SNS 후기: 게시 7일이 지난 X 2건 삭제, 새로 반영한 공개 후기 없음, 교사 대상 후기는 찾지 못함",
         "확인 불가: Argon의 앱 사용 한도·Deep Think 적용 여부, GPT-5.5 종료 후 GPT-5.6 Instant 동작, Arena 텍스트 현재 순위"
-      ]
-    },
-    {
-      "date": "2026-10-13",
-      "summary": "일일 갱신 — 모델 추가·삭제 없음, 추천 유지 (출처 약 11건 확인)",
-      "changes": [
-        "제외: Meta Muse Wonder(10월 12일 발표, AA 지능 지수 Full 56·기본 52) — Meta Muse 앱은 미국·캐나다에서만 제공되고 한국 출시 일정이 없다고 보도되어 목록에 넣지 않음",
-        "새 Claude·ChatGPT·Gemini 모델 없음: Anthropic 뉴스룸(직접 확인), OpenAI(10월 12일은 청소년용 ChatGPT 안전성 평가 보도), Google(업무용 에이전트·앱 연동 소식)",
-        "벤치마크 재확인: AA 지능 지수(Opus 58·Sonnet 56·Astra 53, Muse Wonder 추가), 수능 풀이 보도(Astra 450점)",
-        "SNS 후기: 새로 반영할 공개 후기 없음(Haiku 5.5 버그 수정 테스트 게시물은 요약에서 결과가 잘려 반영하지 않음). 교사 대상 후기는 찾지 못함",
-        "확인 불가: Arena 텍스트 현재 순위, GPT-6 Luna AA 점수(35~38 보도), ChatGPT GPT-5.5 종료(10월 14일 예정) 이후 Instant 안내 변화"
       ]
     }
   ]
