@@ -1,6 +1,18 @@
 {
   "entries": [
     {
+      "date": "2026-12-18",
+      "summary": "모델·추천 유지 (21개 출처 확인)",
+      "changes": [
+        "Claude: 공식 페이지 4곳 직접 확인 — 요금제(Free는 Fable 없음, Pro는 사용 크레딧, Max·Ultra는 주간 한도 50%)·Fable 5.2·Haiku 5.5 수치 변동 없음. 뉴스룸 새 글은 12월 17일 ‘Introducing Claude Conjectures’(과학 분야 글로 분류, 새 모델 발표 아님 — 내용 세부는 확인 불가)",
+        "AA 재확인: Fable 5.2 65(64.8), GPT-6.3 Astra 64(2위), GPT-6.2 Astra 62, Gemini 4 Neon 61(xhigh), Carbon 60, Opus 5.5 59(AA 비교 페이지), GPT-6.2 Sol 57, Hydrogen 54(xhigh). Arena 텍스트: Carbon 1526·Neon 1518",
+        "2027학년도 수능 LLM 풀이: GPT-6.2 Astra·Neon 450, GPT-6.2 Sol·Argon 449.6, Claude Fable 5.2·Opus 5.5 449.3, GPT-6.1 Terra 445.8, K-엑사원 2.5 414.7 재확인. 2026 수능: GPT-6 Astra 450(Korea Times). GPT-5.6 Sol 12월 23일 종료 예정 재확인(Daybreak Blue로 계속 제공된다는 단일 출처는 미확인)",
+        "ChatGPT: Chat·Work 통합·Skydive 재확인(Neowin 등). 기타(모델 변경 아님): Newsweek의 OpenAI 저작권 집단소송(12월 17일). Gemini: Gemini agent 무료 확대·Gemini Live 1/Live Duplex 1 재확인, Gemini Notebook Gemini 4는 구독자 전용 재확인",
+        "SNS 후기: 새로 반영한 공개 후기 없음",
+        "확인 불가: Plus 계정 Chat·Work 통합 적용 완료 시점과 Plus 추론 슬라이더 단계 이름, ChatGPT 추론 메뉴의 Persistent 표시 여부, GPT-6.2 Astra 종료 일정, 맞춤형 GPT 실제 종료 여부, Nano Banana 3 무료 하루 한도·만 18세 미만 사용 가능 여부, Neon 앱 사용 한도, Sonnet 5.5 AA 점수, Hydrogen 앱 노력 단계, Carbon 노력 단계·한도, Fable 5.2·GPT-6.2 Arena 순위, Images 2.6 무료 한도, 2027 수능 대시보드 원문(접속 차단)"
+      ]
+    },
+    {
       "date": "2026-12-17",
       "summary": "모델·추천 유지 (22개 출처 확인)",
       "changes": [
@@ -727,17 +739,6 @@
         "벤치마크 재확인: AA 지능 지수(Opus 58·Sonnet 56·Astra/Fable 53·Haiku 43), 수능 풀이 보도(Astra 450점)",
         "SNS 후기: 새로 반영한 공개 후기 없음, 교사 대상 후기는 찾지 못함",
         "확인 불가: ChatGPT의 GPT-5.6 Sol 메뉴 유지 여부, Gemini 4 Argon 앱 사용 한도, Arena 텍스트 현재 순위"
-      ]
-    },
-    {
-      "date": "2026-10-15",
-      "summary": "일일 갱신 — 모델 추가·삭제 없음, 추천 유지 (출처 약 11건 확인)",
-      "changes": [
-        "새 모델·앱 변경 없음: Anthropic 뉴스룸(직접 확인, 10월 14일 싱가포르 사무소 발표뿐), Google(Gemini 4 Argon 개발자·기업 제공 확대), OpenAI(주 정부 소송 등 정책 보도)",
-        "GPT-5.6 Sol: OpenAI 도움말은 직접 고른 GPT-5.6이 유지된다고 하지만, 일부 Plus 계정 모델 메뉴에서 사라졌다는 사용자 보고·3차 자료가 있어 설명과 노력 안내에 '안 보이면 GPT-6의 같은 단계' 안내 추가(모델·추천은 유지, 공식 확인 시 재검토)",
-        "벤치마크 재확인: AA 지능 지수(Opus 58·Sonnet 56·Astra 53·Haiku 43·Gemini 3.8 Flash 41·Luna 38), 수능 풀이 보도(Astra 450점). Argon·Muse Wonder 점수는 오늘 재확인 못 함",
-        "SNS 후기: Gemini 4 Argon 글쓰기 관련 X 게시물이 있으나 대부분 재게시·주장 위주라 반영하지 않음. 교사 대상 후기는 찾지 못함",
-        "확인 불가: ChatGPT에서 GPT-5.6 Sol이 실제로 메뉴에 남아 있는지(계정·앱별 상이), Arena 텍스트 현재 순위, Argon 앱 사용 한도"
       ]
     }
   ]
