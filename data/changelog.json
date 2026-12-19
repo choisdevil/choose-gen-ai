@@ -1,6 +1,20 @@
 {
   "entries": [
     {
+      "date": "2026-12-20",
+      "summary": "모델 추가·삭제 없음, 추천 변경 없음 (18개 출처 확인)",
+      "changes": [
+        "Claude: 공식 페이지 4곳 직접 확인 — 요금제(무료 Sonnet·Haiku, Pro는 Fable 사용 크레딧, Max·Ultra는 주간 한도 절반)·Fable 5.2·Haiku 5.5 수치 변동 없음. 12월 18일 새 글 ‘Expanding our safeguards on AI research’는 안전장치 관련 글(모델 변경 아님)",
+        "ChatGPT: OpenAI 도움말로 Chat·Work 통합(Default 슬라이더=GPT-6.2 Sol+GPT-6.3 Astra, Medium 이상 Work 도구, Older Models→GPT-6.2 Sol Work) 재확인. 12월 18일 GPT-Live-1.2 음성·영상 기능(TechCrunch) 재확인 — 모델 목록 변경 아님",
+        "Gemini: 12월 18일 Gemini Helium 출시(Hydrogen 대체) 재확인. Helium의 AA 점수는 오늘 검색에서 새로 확인되지 않아 기존 기록(9to5Google 보도 v5.1 55점) 유지. Gemini agent가 한국 포함 4개국 모든 사용자에게 무료 배포 중(12월 14일 Google 블로그·9to5Google)",
+        "AA 재확인: Fable 5.2 65, GPT-6.3 Astra 64(2위), GPT-6.2 Astra 62, Gemini 4 Neon 61(xhigh), Carbon 60, Opus 5.5 59, GPT-6.2 Sol 57",
+        "2027학년도 수능 LLM 풀이: GPT-6.2 Astra·Neon 450, GPT-6.2 Sol·Argon 449.6, Claude Fable 5.2·Opus 5.5 449.3, GPT-6.1 Terra 445.8, K-엑사원 2.5 414.7(아주경제) 재확인. 2026 수능: GPT-6 Astra 450(Korea Times)",
+        "GPT-5.6 Sol: 12월 23일 ChatGPT Chat·Work·Codex 종료 예정 재확인(여러 보도 일치) — 종료 확인 후 삭제 예정",
+        "SNS 후기: 새로 반영한 공개 후기 없음",
+        "확인 불가: Arena 텍스트 Carbon 1526·Neon 1518(오늘 검색에서 같은 수치를 찾지 못함, 기존 값 유지), Gemini Helium의 앱 사고 단계·AI Plus 직접 선택·AI Mode 기본 여부, AA v5.1에서 다른 모델 점수 변화, Plus 계정 Chat·Work 통합 완료 시점, GPT-6.2 Astra 종료 일정, 맞춤형 GPT 실제 종료 여부, Nano Banana 3 무료 한도·만 18세 미만 사용 여부, Neon 앱 한도, Sonnet 5.5 AA 점수, Carbon 단계·한도, 2027 수능 대시보드 원문(네트워크 정책으로 차단)"
+      ]
+    },
+    {
       "date": "2026-12-19",
       "summary": "Gemini 4 Hydrogen 삭제 → Gemini Helium 추가, 대안 추천 1곳 교체 (24개 출처 확인)",
       "changes": [
@@ -730,18 +744,6 @@
         "벤치마크 재확인: AA 지능 지수(Opus 58·Sonnet 56·Astra 53·Haiku 43(max)/38(high)), 수능 풀이 보도(Astra 450점)",
         "SNS 후기: 10월 교사 수업 후기는 찾지 못함(Gemini 요금제 개편 안내 글 등만 확인)",
         "확인 불가: ChatGPT Slides 대상 요금제 공식 확인, GPT-5.6 Sol 메뉴 유지 여부, Argon 앱 한도, Arena 텍스트 현재 순위"
-      ]
-    },
-    {
-      "date": "2026-10-17",
-      "summary": "일일 갱신 — 모델 추가·삭제 없음, 추천 유지 (출처 약 10건 확인)",
-      "changes": [
-        "새 모델·앱 변경 없음: Anthropic 뉴스룸(직접 확인, 10월 15일 이후 새 글 없음), OpenAI(GPT-Live-1.1 음성 모델 순차 적용·소송 보도), Google(Gemini 4 Argon 공식 블로그 출시 안내 — 출처 추가)",
-        "제외: Reflection Beam·Meta Muse Spark Open·Microsoft MAI-Base-2 등 10월 중순 발표 모델은 개발자용·오픈 가중치 모델이라 목록에 넣지 않음",
-        "벤치마크 재확인: AA 지능 지수(Opus 58·Sonnet 56·Astra/Fable 53·Haiku 43), 수능 풀이 보도(Astra 450점)",
-        "SNS 후기: Gemini 4 Argon에 대해 개발자 계정의 상반된 평가(코딩 실사용 비추천 vs 지식 업무 호평)가 있으나 대부분 코딩·홍보성이라 반영하지 않음. 교사 대상 후기는 찾지 못함",
-        "ChatGPT: 일부 집계 사이트가 GPT-6가 GPT-5.6 Sol·Luna를 대체했다고 적었으나 OpenAI 도움말과 엇갈려 기존 표시(메뉴에 없으면 GPT-6 사용 안내) 유지",
-        "확인 불가: Argon 앱 사용 한도 수치, ChatGPT의 GPT-5.6 Sol 메뉴 유지 여부, Arena 텍스트 현재 순위"
       ]
     }
   ]
