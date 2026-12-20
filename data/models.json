@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T08:10:00+09:00",
+  "updatedAt": "2026-12-21T08:10:00+09:00",
   "effortLevels": [
     {
       "id": "low",
@@ -35,7 +35,7 @@
         "free": false,
         "plan": "Claude Pro 이상 (월 $20, 연간 결제 시 월 $17)"
       },
-      "summary": "Anthropic의 Claude 5.5 계열 첫 모델. Artificial Analysis 지능 지수 v5(10월 27일 개편) 발표 때 58점(max)으로 1위였고(11월 AA 비교 페이지에서는 59점), 이후 측정된 Gemini 4 Carbon(59~60점)과 11월 9일 나온 Fable 5.2(65점, max)가 더 높음 — Fable은 무료 제외·Pro는 사용 크레딧. Arena 텍스트는 9월 말 1위로 데뷔했고, 10월 초에는 Gemini 4 Argon이 1위라는 2차 보도가 있어 현재 순위는 확인 불가. 한국어 인터페이스 공식 지원. 참고: Anthropic의 Claude for Teachers(인증 교사 1년 무료)는 미국 K-12 교사 전용이라 한국 교사는 해당되지 않음.",
+      "summary": "Anthropic의 Claude 5.5 계열 첫 모델. Artificial Analysis 지능 지수 v5(10월 27일 개편) 발표 때 58점(max)으로 1위였고(11월 AA 비교 페이지에서는 59점), 이후 측정된 Gemini 4 Carbon(59~60점)과 11월 9일 나온 Fable 5.2(65점, max)가 더 높음. 12월 개편된 v5.1에서는 55점(max)으로 Gemini 4 Carbon(high)·Gemini Helium(xhigh)과 같은 점수(검색 요약) — Fable은 무료 제외·Pro는 사용 크레딧. Arena 텍스트는 9월 말 1위로 데뷔했고, 10월 초에는 Gemini 4 Argon이 1위라는 2차 보도가 있어 현재 순위는 확인 불가. 한국어 인터페이스 공식 지원. 참고: Anthropic의 Claude for Teachers(인증 교사 1년 무료)는 미국 K-12 교사 전용이라 한국 교사는 해당되지 않음.",
       "effortGuide": {
         "low": "Claude에서 모델을 Opus 5.5로 고르고 노력(Effort)을 Low로 설정하세요.",
         "medium": "모델 Opus 5.5, 노력 Medium.",
@@ -44,7 +44,7 @@
         "max": "모델 Opus 5.5, 노력 Max. 응답이 느리고 사용량을 많이 씁니다."
       },
       "verification": "official",
-      "lastVerified": "2026-12-20",
+      "lastVerified": "2026-12-21",
       "sources": [
         {
           "title": "Anthropic — Claude Opus 5.5",
@@ -75,7 +75,7 @@
         "free": true,
         "plan": "무료 (Free 요금제에 Sonnet 제공, 사용 한도 있음)"
       },
-      "summary": "Anthropic의 최신 Sonnet 모델(1M 토큰 문맥). Artificial Analysis 지능 지수 상위권 모델로 보고되나, 점수는 출처·버전마다 54~56점으로 엇갈려 적지 않음. 무료 요금제에서도 Artifacts, 파일 만들기, 웹 검색, 슬라이드·문서 만들기를 쓸 수 있음.",
+      "summary": "Anthropic의 최신 Sonnet 모델(1M 토큰 문맥). Artificial Analysis 지능 지수 상위권 모델로 보고되나, 점수는 출처·버전마다 54~56점으로 엇갈렸고, 12월 개편된 v5.1에서는 52점이라는 보도(Digital Trends, 단일 출처)가 있음. 무료 요금제에서도 Artifacts, 파일 만들기, 웹 검색, 슬라이드·문서 만들기를 쓸 수 있음.",
       "effortGuide": {
         "low": "모델을 Sonnet 5.5로 고르고 노력(Effort)을 Low로. 무료 요금제에서 노력 선택지가 보이지 않으면 기본값(Medium) 그대로 쓰세요.",
         "medium": "모델 Sonnet 5.5, 노력 Medium (Claude 앱 기본값).",
@@ -84,7 +84,7 @@
         "max": "모델 Sonnet 5.5, 노력 Max. 선택지가 없으면 가장 높은 단계를 쓰세요."
       },
       "verification": "official",
-      "lastVerified": "2026-12-20",
+      "lastVerified": "2026-12-21",
       "sources": [
         {
           "title": "Anthropic — Claude Sonnet 5.5",
@@ -120,7 +120,7 @@
         "max": "모델 Fable 5.2, 노력 Max. 사용 크레딧·한도를 빨리 씁니다."
       },
       "verification": "official",
-      "lastVerified": "2026-12-20",
+      "lastVerified": "2026-12-21",
       "sources": [
         {
           "title": "Anthropic — Introducing Claude Fable 5.2 and Claude Mythos 5.2",
@@ -160,7 +160,7 @@
         "max": "모델 Fable 5.1, 노력 Max."
       },
       "verification": "official",
-      "lastVerified": "2026-12-20",
+      "lastVerified": "2026-12-21",
       "sources": [
         {
           "title": "Anthropic — Claude Fable 5.1",
@@ -192,7 +192,7 @@
         "max": "모델 Haiku 5.5, 노력 Max. 복잡한 결과물이 필요하면 Haiku보다 Sonnet 5.5·Opus 5.5가 알맞아요."
       },
       "verification": "official",
-      "lastVerified": "2026-12-20",
+      "lastVerified": "2026-12-21",
       "sources": [
         {
           "title": "Anthropic — Introducing Claude Haiku 5.5",
@@ -228,7 +228,7 @@
         "max": "생각 강도 Pro — Pro 요금제 전용(GPT-6 메뉴에서는 GPT-6 Pro=Astra). Plus라면 High를 쓰세요."
       },
       "verification": "search-summary",
-      "lastVerified": "2026-12-20",
+      "lastVerified": "2026-12-21",
       "sources": [
         {
           "title": "OpenAI — GPT-6 and Intelligent UI for everyone (2026-10-07)",
@@ -355,7 +355,7 @@
         "free": false,
         "plan": "ChatGPT Plus·Pro·Business·Enterprise·Edu와 Codex(Free·Go는 발표 대상에 없음). Chat·Work 통합 전 계정은 Work 모드에서, 통합된 계정은 일반 대화의 추론 슬라이더에서 선택. Plus·Pro는 GPT-6.2 Astra보다 Astra 사용량 3배"
       },
-      "summary": "12월 11일 OpenAI가 공개한 GPT-6.2 Astra 후속 최상위 모델(OpenAI Developers X·CNBC·MacRumors·Fortune 보도). ChatGPT와 Codex의 Plus·Pro·Business·Enterprise·Edu 사용자에게 순차 제공되고, Plus·Pro·Business는 GPT-6.2 Astra 대비 포함 사용량이 3배. 오디오·영상을 직접 처리하고, 최대 노력보다 더 오래 한 요청에 매달리는 ‘Persistent’ 모드는 OpenAI 발표상 Codex와 API(Responses API)용(ChatGPT 추론 메뉴에도 보였다는 보도가 있으나 확인 불가). Artificial Analysis 지능 지수 64점(max)으로 Claude Fable 5.2(65)에 이어 2위(persistent 63, xhigh 62, high 61, medium 57, low 43), 과제당 비용은 약 $6.13으로 Fable 5.2($26.54)보다 낮음. OpenAI 도움말 기준 GPT-6.2 Astra처럼 일반 Chat 탭이 아니라 Work 모드(데스크톱 앱 등)와 Codex에서 고르며, Work 새 대화 기본 모델이 될 수 있고 이때 기본 추론 수준은 Plus는 Light, Pro는 Medium. 모바일에서는 직접 GPT-6.3 Astra로 바꿔야 할 수 있음. 12월 14일부터 OpenAI가 Chat·Work 탭을 하나로 합치는 중(OpenAI 도움말: Pro부터 단계적 적용, Plus·Business로 확대 보도) — 통합된 계정은 메시지 창의 모델 이름을 눌러 나오는 추론 슬라이더에서 Default가 GPT-6.2 Sol과 GPT-6.3 Astra를 함께 묶고, 추론을 Medium 이상으로 올리면 슬라이드·웹사이트·파일 만들기 같은 Work 도구를 쓸 수 있음. GPT-6.2 Astra 종료 일정은 발표되지 않음.",
+      "summary": "12월 11일 OpenAI가 공개한 GPT-6.2 Astra 후속 최상위 모델(OpenAI Developers X·CNBC·MacRumors·Fortune 보도). ChatGPT와 Codex의 Plus·Pro·Business·Enterprise·Edu 사용자에게 순차 제공되고, Plus·Pro·Business는 GPT-6.2 Astra 대비 포함 사용량이 3배. 오디오·영상을 직접 처리하고, 최대 노력보다 더 오래 한 요청에 매달리는 ‘Persistent’ 모드는 OpenAI 발표상 Codex와 API(Responses API)용(ChatGPT 추론 메뉴에도 보였다는 보도가 있으나 확인 불가). Artificial Analysis 지능 지수 v5.0.1에서 64점(max)으로 Claude Fable 5.2(65)에 이어 2위(v5.1에서는 61점으로 Fable 5.2 62점에 이어 여전히 2위, 검색 요약)(persistent 63, xhigh 62, high 61, medium 57, low 43), 과제당 비용은 약 $6.13으로 Fable 5.2($26.54)보다 낮음. OpenAI 도움말 기준 GPT-6.2 Astra처럼 일반 Chat 탭이 아니라 Work 모드(데스크톱 앱 등)와 Codex에서 고르며, Work 새 대화 기본 모델이 될 수 있고 이때 기본 추론 수준은 Plus는 Light, Pro는 Medium. 모바일에서는 직접 GPT-6.3 Astra로 바꿔야 할 수 있음. 12월 14일부터 OpenAI가 Chat·Work 탭을 하나로 합치는 중(OpenAI 도움말: Pro부터 단계적 적용, Plus·Business로 확대 보도) — 통합된 계정은 메시지 창의 모델 이름을 눌러 나오는 추론 슬라이더에서 Default가 GPT-6.2 Sol과 GPT-6.3 Astra를 함께 묶고, 추론을 Medium 이상으로 올리면 슬라이드·웹사이트·파일 만들기 같은 Work 도구를 쓸 수 있음. GPT-6.2 Astra 종료 일정은 발표되지 않음.",
       "effortGuide": {
         "low": "(통합된 계정) 메시지 창의 모델 이름 → 추론 슬라이더에서 낮은 단계. (Default는 GPT-6.2 Sol과 GPT-6.3 Astra를 함께 묶어요. 어느 단계가 어느 모델인지는 화면에 표시돼요.) (통합 전 계정) Chat → Work 전환 → 모델 목록에서 GPT-6.3 Astra → Light.",
         "medium": "추론 슬라이더를 Medium으로(이 단계부터 Work 도구 사용 가능). 통합 전 계정은 Work 모드 → GPT-6.3 Astra → Medium.",
@@ -364,7 +364,7 @@
         "max": "추론 슬라이더의 가장 높은 단계(Pro는 ‘Pro’ 단계가 보임). Persistent 모드는 발표상 Codex·API용이에요. 한도를 빨리 쓰니 꼭 필요한 일에만."
       },
       "verification": "search-summary",
-      "lastVerified": "2026-12-20",
+      "lastVerified": "2026-12-21",
       "sources": [
         {
           "title": "OpenAI Developers (X) — GPT-6.3 Astra 제공 범위 (2026-12-11)",
@@ -424,7 +424,7 @@
         "max": "Work 모드 → 모델 GPT-6.2 Astra → 가장 높은 추론 수준. 한도를 빨리 쓰니 꼭 필요한 일에만."
       },
       "verification": "search-summary",
-      "lastVerified": "2026-12-20",
+      "lastVerified": "2026-12-21",
       "sources": [
         {
           "title": "OpenAI — Introducing GPT-6.2 Astra and Sol",
@@ -476,7 +476,7 @@
         "max": "Work 모드 → 모델 GPT-6.2 Sol → 가장 높은 추론 수준. 더 어려운 작업이면 같은 Work 모드에서 GPT-6.2 Astra를 고르세요."
       },
       "verification": "search-summary",
-      "lastVerified": "2026-12-20",
+      "lastVerified": "2026-12-21",
       "sources": [
         {
           "title": "OpenAI — Introducing GPT-6.2 Astra and Sol",
@@ -564,7 +564,7 @@
         "max": "Work 모드 → GPT-6 Astra → 추론 수준 높음(Higher, 최고 단계). 한도를 빨리 쓰니 꼭 필요한 일에만."
       },
       "verification": "search-summary",
-      "lastVerified": "2026-12-20",
+      "lastVerified": "2026-12-21",
       "sources": [
         {
           "title": "OpenAI — GPT-6 Astra",
@@ -772,7 +772,7 @@
         "max": "모델 4 Carbon, 보이는 가장 높은 노력 단계. 단계 구성은 확인 불가."
       },
       "verification": "search-summary",
-      "lastVerified": "2026-12-20",
+      "lastVerified": "2026-12-21",
       "sources": [
         {
           "title": "9to5Google — Gemini 4 Carbon rolling out to Gemini app for AI Ultra (2026-11-10)",
@@ -812,7 +812,7 @@
         "max": "모델 4 Neon → Extra High가 가장 높은 단계예요(별도 max 없음). AI Ultra라면 Gemini 4 Carbon(가장 복잡한 작업)도 고를 수 있어요."
       },
       "verification": "search-summary",
-      "lastVerified": "2026-12-20",
+      "lastVerified": "2026-12-21",
       "sources": [
         {
           "title": "Google — Introducing Gemini 4 Neon",
@@ -855,7 +855,7 @@
         "free": false,
         "plan": "Google AI Pro·Ultra는 Gemini 앱 모델 메뉴에서 선택, 무료는 Auto 모델 선택을 통해 연결(Google 도움말·9to5Google 보도). AI Plus의 직접 선택 여부는 확인 불가"
       },
-      "summary": "12월 18일 Google이 공개한 빠른 일상용 모델로, 출시 한 달여 만에 Gemini 앱의 Gemini 4 Hydrogen을 대체(9to5Google·The Next Web 보도, Hydrogen은 API에만 남음). Google은 기본 사고 단계에서 Hydrogen의 최고 지능 점수와 같은 수준을 출력 토큰 40% 이상 적게 써서 낸다고 발표(제조사 수치), 가격은 Hydrogen과 같음. Gemini 앱·Gemini agent의 기본 모델이며 AI Pro·Ultra는 Google 검색 AI Mode에서도 사용. Artificial Analysis 지능 지수 v5.1에서 55점(xhigh)으로 같은 기준 Hydrogen(50)보다 높다는 보도(9to5Google). 앱 메뉴의 사고 단계 구성은 확인 불가.",
+      "summary": "12월 18일 Google이 공개한 빠른 일상용 모델로, 출시 한 달여 만에 Gemini 앱의 Gemini 4 Hydrogen을 대체(9to5Google·The Next Web 보도, Hydrogen은 API에만 남음). Google은 기본 사고 단계에서 Hydrogen의 최고 지능 점수와 같은 수준을 출력 토큰 40% 이상 적게 써서 낸다고 발표(제조사 수치), 가격은 Hydrogen과 같음. Gemini 앱·Gemini agent의 기본 모델이며 AI Pro·Ultra는 Google 검색 AI Mode에서도 사용. Artificial Analysis 지능 지수 v5.1에서 55점(xhigh; high 50, medium 40, low 25, minimal 21)으로 같은 기준 Hydrogen(50)보다 높고 Claude Opus 5.5(max, 55)와 같은 점수, 과제당 비용은 약 $3.80로 Opus 5.5(약 $11.99)의 3분의 1 수준이라는 보도(9to5Google·OfficeChai·Crypto Briefing, AA 원문은 접속 차단으로 검색 요약). 앱 메뉴의 사고 단계 구성은 확인 불가.",
       "effortGuide": {
         "low": "Gemini 앱 모델 메뉴에서 Helium 선택(무료는 Auto). 사고 단계 메뉴가 있으면 낮은 단계 — 단계 구성은 확인하지 못했어요.",
         "medium": "모델 Helium, 사고 단계 메뉴가 있으면 중간. 무료는 Auto.",
@@ -864,7 +864,7 @@
         "max": "AI Pro 이상이면 Gemini 4 Neon(가장 높은 사고 단계), AI Ultra라면 Gemini 4 Carbon을 고르세요."
       },
       "verification": "search-summary",
-      "lastVerified": "2026-12-20",
+      "lastVerified": "2026-12-21",
       "sources": [
         {
           "title": "9to5Google — Gemini Helium, Hydrogen 대체 (2026-12-18)",
@@ -904,7 +904,7 @@
         "max": "별도 노력 설정이 없어요. 필요한 자료만 골라 올리면 답이 더 정확해집니다."
       },
       "verification": "search-summary",
-      "lastVerified": "2026-12-20",
+      "lastVerified": "2026-12-21",
       "sources": [
         {
           "title": "Google — NotebookLM is now Gemini Notebook",
@@ -984,7 +984,7 @@
         "max": "노력 설정은 없어요. 원하는 구도·글자·스타일을 구체적으로 적으세요."
       },
       "verification": "search-summary",
-      "lastVerified": "2026-12-20",
+      "lastVerified": "2026-12-21",
       "sources": [
         {
           "title": "Google — Nano Banana 3 (2026-12-08)",
