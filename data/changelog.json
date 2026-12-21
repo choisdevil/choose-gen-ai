@@ -1,6 +1,21 @@
 {
   "entries": [
     {
+      "date": "2026-12-22",
+      "summary": "Claude Opus 5.6·Sonnet 5.6 추가, Claude 추천 전체를 5.6으로 교체 (24개 출처 확인)",
+      "changes": [
+        "모델 추가: 12월 21일 Anthropic이 Claude Opus 5.6·Sonnet 5.6 공개(공식 발표·변경 기록·도움말 직접 확인). Sonnet 5.6은 Claude 무료 요금제의 새 기본 모델, 두 모델 모두 전체 유료 요금제에서 사용 가능, 가격은 5.5와 같음. 12월 21일~1월 3일 유료 요금제 사용 한도 최대 2배. Opus 5.5·Sonnet 5.5는 계속 쓸 수 있다고 밝혀 삭제하지 않음",
+        "추천 변경: Claude Opus 5.5 → Opus 5.6, Claude Sonnet 5.5 → Sonnet 5.6으로 유료·무료 추천과 대안을 모두 교체. 근거는 제조사 발표 표(AA 지능 지수 v5.1 Opus 5.6 65·Sonnet 5.6 59, Opus 5.5 55·Sonnet 5.5 52). 수치를 쓰던 추천 이유(수업 설계·평가 문항·학술 연구·퀴즈 앱·스프레드시트)를 새 수치로 고치고, 5.6의 문맥 길이는 발표에 없어 ‘1M 토큰’ 표현은 빼거나 요금제 페이지 기준으로 고침",
+        "Claude 기타: 공식 요금제 표는 모델 버전 없이 Free=Sonnet·Haiku, Pro 이상=Opus 포함, Fable은 Pro 사용 크레딧·Max·Ultra 주간 한도 절반으로 변동 없음. 같은 날 Claude 헌법 개정, Claude 3D Builds(베타), Claude Duet의 모델·노력 선택 기능 발표. Fable 5.2·Haiku 5.5 발표 수치 변동 없음",
+        "AA 지수 v5.1 재확인(검색 요약, AA 원문 차단): Fable 5.2 62, GPT-6.3 Astra 61, Neon 59, Opus 5.5 55, GPT-6.2 Sol 54. Gemini Helium 설명에 Terminal-Bench 4.1 62%·환각률 18% 보도 추가",
+        "ChatGPT: OpenAI 도움말로 Chat·Work 통합 재확인(기본 Sol은 Fast·Ultrafast 미지원 → Older Models→GPT-6.2 Sol Work, 설정에서 ‘Higher Intelligence’ 끄기 가능). 12월 21일 사이버보안용 GPT-6.2 Cyber 발표(CNBC), 내부 실험 모델 EIM1 사용 중단 보도(Al Jazeera) — 둘 다 일반 앱 모델 목록과 무관하다고 판단, 세부는 확인 불가",
+        "Gemini: Gemini agent(한국 포함 무료)·Gemini Live 업그레이드 재확인. 11월 19일 고쳐진 Gemini 웹 채팅 제목 노출 취약점 보도 — 모델 변경 아님",
+        "2027학년도 수능 LLM 풀이(아주경제)·2026 수능 GPT-6 Astra 450(Korea Times) 재확인 — Opus·Sonnet 5.6 결과는 없음. GPT-5.6 Sol 12월 23일 종료 예정 재확인",
+        "SNS 후기: 새로 반영한 공개 후기 없음",
+        "확인 불가: Opus 5.6·Sonnet 5.6의 AA 원문 점수·Arena 순위·문맥 길이·앱 기본 노력 단계·무료 요금제의 노력 선택 가능 여부, 무료 요금제에서 Sonnet 5.5 선택 가능 여부, GPT-6.2 Cyber의 ChatGPT 제공 여부, GPT-6.2 Astra의 v5.1 점수, Arena 텍스트 전체 순위(기존 값 유지), Gemini Helium의 앱 사고 단계·AI Plus 직접 선택·AI Mode 기본 여부, Plus 계정 Chat·Work 통합 완료 시점, GPT-6.2 Astra 종료 일정, 맞춤형 GPT 실제 종료 여부, Nano Banana 3 무료 한도·만 18세 미만 사용 여부, Neon 앱 한도, Carbon 단계·한도, 2027 수능 대시보드 원문(차단)"
+      ]
+    },
+    {
       "date": "2026-12-21",
       "summary": "모델 추가·삭제 없음, 추천 변경 없음 — AA 지능 지수 v5.1 점수 반영 (20개 출처 확인)",
       "changes": [
@@ -737,16 +752,6 @@
         "벤치마크 재확인: AA 지능 지수(Opus 58·Sonnet 56·Astra 53·Sol 48), 수능 풀이 보도(Astra 450점). Haiku 5.5 점수는 오늘 재확인하지 못해 번역 무료 추천 이유에서 숫자를 뺌(추천은 유지)",
         "SNS 후기: 새로 반영한 공개 후기 없음",
         "확인 불가: ChatGPT의 GPT-5.6 Sol 메뉴 유지 여부, ChatGPT Slides 대상 요금제, Argon 앱 한도, Arena 텍스트 현재 순위"
-      ]
-    },
-    {
-      "date": "2026-10-19",
-      "summary": "변경 없음 — 모델·추천 유지 (8개 출처 확인)",
-      "changes": [
-        "새 모델·앱 변경 없음: Anthropic 뉴스룸(직접 확인, 10월 18일 공익 투자 글뿐), OpenAI(소송 관련 보도), Google(10월 초 발표 이후 새 소식 없음)",
-        "벤치마크 재확인: AA 지능 지수(Opus 58·Sonnet 56·Astra 53·Haiku 43·Luna 38), 수능 풀이 보도(Astra 450점)",
-        "SNS 후기: 10월 교사 수업 후기는 찾지 못함",
-        "확인 불가: ChatGPT의 GPT-5.6 Sol 메뉴 유지 여부, ChatGPT Slides 대상 요금제 공식 확인, Argon 앱 한도, Arena 텍스트 현재 순위"
       ]
     }
   ]

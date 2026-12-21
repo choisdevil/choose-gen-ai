@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T08:10:00+09:00",
+  "updatedAt": "2026-12-22T08:10:00+09:00",
   "guidelines": [
     {
       "title": "학교생활기록 작성 및 관리지침 (교육부훈령 제555호, 2026.3.1. 시행)",
@@ -49,12 +49,12 @@
           ],
           "recommend": {
             "paid": {
-              "model": "claude-opus-5-5",
+              "model": "claude-opus-5-6",
               "effort": "high",
-              "why": "Artificial Analysis 지능 지수 v5 발표 때 58점으로 1위였던 최상위권 모델이라 긴 설계 문서를 한 번에 짜기에 알맞아요. 차시 흐름과 평가까지 엮으려면 high가 적당합니다."
+              "why": "12월 21일 나온 Opus 5.6은 제조사 발표 표 기준 Artificial Analysis 지능 지수 v5.1 65점(max)으로 비교 모델 중 가장 높아 긴 설계 문서를 한 번에 짜기에 알맞아요. 차시 흐름과 평가까지 엮으려면 high가 적당합니다."
             },
             "free": {
-              "model": "claude-sonnet-5-5",
+              "model": "claude-sonnet-5-6",
               "effort": "medium",
               "why": "무료 요금제에서 쓸 수 있고 Artificial Analysis 지능 지수 상위권으로 보고된 모델입니다. 앱 기본 노력(Medium)으로 충분해요."
             }
@@ -87,12 +87,12 @@
           ],
           "recommend": {
             "paid": {
-              "model": "claude-opus-5-5",
+              "model": "claude-opus-5-6",
               "effort": "medium",
               "why": "종합 벤치마크 1위 모델이고, Claude는 모든 요금제에서 문서·슬라이드 만들기를 대화 안에서 바로 쓸 수 있어요(9/16 릴리스 노트). 활동지 한 장은 medium이면 충분합니다."
             },
             "free": {
-              "model": "claude-sonnet-5-5",
+              "model": "claude-sonnet-5-6",
               "effort": "medium",
               "why": "무료 요금제에서도 파일 만들기·Docs 기능을 쓸 수 있어 바로 인쇄용 문서로 받을 수 있어요."
             }
@@ -129,12 +129,12 @@
           ],
           "recommend": {
             "paid": {
-              "model": "claude-opus-5-5",
+              "model": "claude-opus-5-6",
               "effort": "medium",
               "why": "Claude Slides를 대화 안에서 바로 쓸 수 있고(9/16 릴리스 노트), 종합 벤치마크 1위 모델이라 구성까지 한 번에 잡아 줍니다."
             },
             "free": {
-              "model": "claude-sonnet-5-5",
+              "model": "claude-sonnet-5-6",
               "effort": "medium",
               "why": "Slides 기능이 모든 요금제에 열려 있어(9/16 릴리스 노트) 무료로도 슬라이드 초안을 받을 수 있어요."
             }
@@ -178,14 +178,14 @@
           ],
           "recommend": {
             "paid": {
-              "model": "claude-sonnet-5-5",
+              "model": "claude-sonnet-5-6",
               "effort": "medium",
               "why": "종합 지능 지수 상위권 모델로, 문장을 학년 수준에 맞게 바꾸는 일은 medium이면 충분하고 빠릅니다."
             },
             "free": {
-              "model": "claude-sonnet-5-5",
+              "model": "claude-sonnet-5-6",
               "effort": "medium",
-              "why": "유료 추천과 같은 Sonnet 5.5를 무료 요금제에서도 고를 수 있어요(사용 한도 있음). 10월 9일부터 무료 Gemini가 Flash-Lite만 제공해 무료 추천을 바꿨어요."
+              "why": "유료 추천과 같은 Sonnet 5.6이 12월 21일부터 무료 요금제 기본 모델이에요(사용 한도 있음). 10월 9일부터 무료 Gemini가 Flash-Lite만 제공해 무료 추천을 바꿨어요."
             }
           },
           "alternatives": [
@@ -217,12 +217,12 @@
           ],
           "recommend": {
             "paid": {
-              "model": "claude-sonnet-5-5",
+              "model": "claude-sonnet-5-6",
               "effort": "high",
-              "why": "제조사 발표 Terminal-Bench 4.0에서 Sonnet 5.5(70.6%)가 Opus 5.5(66.4%)보다 높았고, Artifacts로 결과를 바로 실행해 볼 수 있어요."
+              "why": "제조사 발표 FrontierCode 2.0에서 Sonnet 5.6이 52.1%(xhigh)로 GPT-6.3 Astra(44.1%)보다 높았고, API 가격은 Opus 5.6의 절반이에요. Artifacts로 결과를 바로 실행해 볼 수 있어요."
             },
             "free": {
-              "model": "claude-sonnet-5-5",
+              "model": "claude-sonnet-5-6",
               "effort": "medium",
               "why": "무료 요금제에도 Artifacts·코드 실행이 포함되어 있어 만든 퀴즈를 바로 띄워 볼 수 있어요."
             }
@@ -265,12 +265,12 @@
           ],
           "recommend": {
             "paid": {
-              "model": "claude-opus-5-5",
+              "model": "claude-opus-5-6",
               "effort": "xhigh",
-              "why": "종합 벤치마크 최상위권 모델(Artificial Analysis 지능 지수 v5 발표 때 58점으로 1위, max 노력). 노력을 높일수록 점수가 오르는 모델이고, 문항 세트는 오류를 줄이는 게 중요해 xhigh를 권합니다."
+              "why": "종합 벤치마크 최상위권 모델(제조사 발표 표 기준 Artificial Analysis 지능 지수 v5.1 65점, max 노력). 노력을 높일수록 점수가 오르는 모델이고, 문항 세트는 오류를 줄이는 게 중요해 xhigh를 권합니다."
             },
             "free": {
-              "model": "claude-sonnet-5-5",
+              "model": "claude-sonnet-5-6",
               "effort": "high",
               "why": "무료 요금제에서 쓸 수 있는 모델 중 Artificial Analysis 지능 지수가 높은 편이에요. 노력 선택지가 없으면 기본값으로 쓰고 '단계별로 검토해 줘'라고 요청하세요."
             }
@@ -308,7 +308,7 @@
               "why": "‘2027학년도 수능 LLM 풀이’ 대시보드(개인 프로젝트, 공식 성적 아님, 자체 450점 환산)에서 GPT-6.2 Sol이 449.6점으로 보도되어, 문항을 직접 풀어 정답을 교차 확인하는 데 알맞아요. 11월 23일부터 유료 요금제의 일반 채팅에 적용 중이에요(GPT-5.6은 12월 23일 종료 예정)."
             },
             "free": {
-              "model": "claude-sonnet-5-5",
+              "model": "claude-sonnet-5-6",
               "effort": "high",
               "why": "무료로 쓸 수 있는 모델 중 지능 지수가 높은 편이라 풀이 과정 검토에 알맞아요. 유료 추천(GPT-5.6)과 다른 회사 모델이라 교차 확인에도 좋아요."
             }
@@ -320,7 +320,7 @@
               "why": "같은 평가에서 유일하게 만점(450)으로 보도된 모델. ChatGPT Pro 이상 요금제가 있을 때만."
             },
             {
-              "model": "claude-opus-5-5",
+              "model": "claude-opus-5-6",
               "effort": "xhigh",
               "why": "다른 회사 모델로 한 번 더 풀게 하면 서로 다른 오류를 잡기 쉬워요."
             },
@@ -350,12 +350,12 @@
           ],
           "recommend": {
             "paid": {
-              "model": "claude-opus-5-5",
+              "model": "claude-opus-5-6",
               "effort": "high",
               "why": "평가 요소와 수준별 기술을 일관되게 맞추는 일이라 추론 품질이 중요해요. 종합 벤치마크 1위 모델을 high로 쓰세요."
             },
             "free": {
-              "model": "claude-sonnet-5-5",
+              "model": "claude-sonnet-5-6",
               "effort": "medium",
               "why": "무료로 쓸 수 있는 상위권 모델이고, 표 형식 결과물을 잘 만들어 줍니다."
             }
@@ -388,19 +388,19 @@
           ],
           "recommend": {
             "paid": {
-              "model": "claude-sonnet-5-5",
+              "model": "claude-sonnet-5-6",
               "effort": "medium",
               "why": "답안마다 반복하는 작업이라 속도가 중요해요. 지능 지수 상위권 모델을 기본 노력으로 쓰면 품질과 속도의 균형이 좋습니다."
             },
             "free": {
-              "model": "claude-sonnet-5-5",
+              "model": "claude-sonnet-5-6",
               "effort": "medium",
-              "why": "유료 추천과 같은 Sonnet 5.5를 무료로도 쓸 수 있어요. 답안이 많으면 무료 사용 한도에 빨리 닿을 수 있으니 나눠서 요청하세요."
+              "why": "유료 추천과 같은 Sonnet 5.6을 무료로도 쓸 수 있어요(무료 기본 모델). 답안이 많으면 무료 사용 한도에 빨리 닿을 수 있으니 나눠서 요청하세요."
             }
           },
           "alternatives": [
             {
-              "model": "claude-opus-5-5",
+              "model": "claude-opus-5-6",
               "effort": "high",
               "why": "고난도 논술형처럼 판단이 까다로운 답안에만 쓰세요."
             }
@@ -425,12 +425,12 @@
           ],
           "recommend": {
             "paid": {
-              "model": "claude-opus-5-5",
+              "model": "claude-opus-5-6",
               "effort": "high",
               "why": "과제·채점 기준·AI 활용 허용 범위를 함께 설계해야 해서 추론이 깊은 설정이 좋아요."
             },
             "free": {
-              "model": "claude-sonnet-5-5",
+              "model": "claude-sonnet-5-6",
               "effort": "medium",
               "why": "무료로 쓸 수 있는 상위권 모델이에요."
             }
@@ -467,12 +467,12 @@
           ],
           "recommend": {
             "paid": {
-              "model": "claude-sonnet-5-5",
+              "model": "claude-sonnet-5-6",
               "effort": "low",
               "why": "교사가 쓴 초안의 맞춤법·어색한 문장만 가볍게 다듬는 용도라 빠른 low로 충분해요. 새 문장을 만들게 하지 마세요."
             },
             "free": {
-              "model": "claude-sonnet-5-5",
+              "model": "claude-sonnet-5-6",
               "effort": "low",
               "why": "무료로도 문장 교정 용도로 충분합니다."
             }
@@ -507,7 +507,7 @@
           ],
           "recommend": {
             "paid": {
-              "model": "claude-opus-5-5",
+              "model": "claude-opus-5-6",
               "effort": "high",
               "why": "기재요령 PDF를 올리고 규정 대조를 시키는 일이라 긴 문서를 정확히 읽는 능력이 중요해요."
             },
@@ -554,12 +554,12 @@
           ],
           "recommend": {
             "paid": {
-              "model": "claude-sonnet-5-5",
+              "model": "claude-sonnet-5-6",
               "effort": "medium",
               "why": "정해진 형식의 문서라 최상위 모델까지는 필요 없어요. 상위권 모델을 기본 노력으로 쓰면 빠르고 충분합니다."
             },
             "free": {
-              "model": "claude-sonnet-5-5",
+              "model": "claude-sonnet-5-6",
               "effort": "low",
               "why": "무료로 쓸 수 있고, 예시 공문을 주면 형식을 잘 따라 합니다."
             }
@@ -591,7 +591,7 @@
           ],
           "recommend": {
             "paid": {
-              "model": "claude-sonnet-5-5",
+              "model": "claude-sonnet-5-6",
               "effort": "low",
               "why": "짧고 형식이 정해진 글이라 low로 빠르게 받는 게 효율적이에요."
             },
@@ -629,9 +629,9 @@
           ],
           "recommend": {
             "paid": {
-              "model": "claude-sonnet-5-5",
+              "model": "claude-sonnet-5-6",
               "effort": "low",
-              "why": "메모를 정리하는 일은 빠른 low로 충분해요. 1M 토큰 문맥이라 긴 녹취록도 한 번에 넣을 수 있어요."
+              "why": "메모를 정리하는 일은 빠른 low로 충분해요. Anthropic은 Sonnet 5.6이 Low 노력에서도 Sonnet 5.5보다 낫다고 설명해요."
             },
             "free": {
               "model": "notebooklm",
@@ -663,12 +663,12 @@
           ],
           "recommend": {
             "paid": {
-              "model": "claude-sonnet-5-5",
+              "model": "claude-sonnet-5-6",
               "effort": "medium",
-              "why": "수식·스크립트는 코딩 능력이 중요해요. 제조사 발표 Terminal-Bench 4.0에서 70.6%로 Opus 5.5보다 높게 나온 모델입니다."
+              "why": "수식·스크립트는 코딩 능력이 중요해요. 제조사 발표 FrontierCode 2.0에서 52.1%(xhigh)로 Sonnet 5.5(42.2%)보다 크게 오른 모델입니다."
             },
             "free": {
-              "model": "claude-sonnet-5-5",
+              "model": "claude-sonnet-5-6",
               "effort": "medium",
               "why": "무료 요금제에서도 코드 실행·파일 만들기가 가능해 표를 직접 처리해 볼 수 있어요."
             }
@@ -701,12 +701,12 @@
           ],
           "recommend": {
             "paid": {
-              "model": "claude-opus-5-5",
+              "model": "claude-opus-5-6",
               "effort": "high",
               "why": "목표-추진 내용-예산-평가를 일관되게 엮는 긴 문서라 종합 벤치마크 1위 모델을 high로 권합니다."
             },
             "free": {
-              "model": "claude-sonnet-5-5",
+              "model": "claude-sonnet-5-6",
               "effort": "medium",
               "why": "무료로 쓸 수 있는 상위권 모델이고, 파일로 바로 받을 수 있어요."
             }
@@ -752,7 +752,7 @@
           ],
           "recommend": {
             "paid": {
-              "model": "claude-sonnet-5-5",
+              "model": "claude-sonnet-5-6",
               "effort": "low",
               "why": "짧은 문구라 빠른 low로 여러 버전을 받아 고르는 게 좋아요."
             },
@@ -764,7 +764,7 @@
           },
           "alternatives": [
             {
-              "model": "claude-opus-5-5",
+              "model": "claude-opus-5-6",
               "effort": "medium",
               "why": "민감한 민원 답변처럼 어조가 중요한 글은 한 단계 높은 모델로 검토하세요."
             }
@@ -790,12 +790,12 @@
           ],
           "recommend": {
             "paid": {
-              "model": "claude-opus-5-5",
+              "model": "claude-opus-5-6",
               "effort": "medium",
               "why": "상황별 질문 흐름과 반응을 설계하는 일이라 상위 모델이 좋아요. 대화 연습은 응답이 빨라야 해서 medium이 적당합니다."
             },
             "free": {
-              "model": "claude-sonnet-5-5",
+              "model": "claude-sonnet-5-6",
               "effort": "medium",
               "why": "무료로 역할극(학부모 역할 등) 연습을 해 볼 수 있어요."
             }
@@ -824,14 +824,14 @@
           ],
           "recommend": {
             "paid": {
-              "model": "claude-opus-5-5",
+              "model": "claude-opus-5-6",
               "effort": "medium",
               "why": "이번 갱신에서 번역 전용 벤치마크는 확인하지 못해 종합 벤치마크 1위 모델을 기준으로 추천해요."
             },
             "free": {
               "model": "claude-haiku-5-5",
               "effort": "low",
-              "why": "Anthropic이 양이 많고 빠른 응답이 필요한 일용으로 낸 모델로 무료 요금제에서도 고를 수 있어요. 중요한 안내문은 Sonnet 5.5로 한 번 더 검토하세요."
+              "why": "Anthropic이 양이 많고 빠른 응답이 필요한 일용으로 낸 모델로 무료 요금제에서도 고를 수 있어요. 중요한 안내문은 Sonnet 5.6으로 한 번 더 검토하세요."
             }
           },
           "alternatives": [
@@ -871,7 +871,7 @@
           ],
           "recommend": {
             "paid": {
-              "model": "claude-opus-5-5",
+              "model": "claude-opus-5-6",
               "effort": "high",
               "why": "Claude Pro 요금제에 Research 기능이 포함되어 있고, 종합 벤치마크 1위 모델로 여러 출처를 종합하기 좋아요."
             },
@@ -915,9 +915,9 @@
           ],
           "recommend": {
             "paid": {
-              "model": "claude-sonnet-5-5",
+              "model": "claude-sonnet-5-6",
               "effort": "medium",
-              "why": "1M 토큰 문맥을 지원해 두꺼운 지침·해설서도 통째로 넣고 요약할 수 있어요."
+              "why": "두꺼운 지침·해설서를 파일로 올려 요약할 수 있어요. 요금제 페이지 기준 문맥 길이는 모델에 따라 최대 1M 토큰이에요."
             },
             "free": {
               "model": "notebooklm",
@@ -954,12 +954,12 @@
           ],
           "recommend": {
             "paid": {
-              "model": "claude-opus-5-5",
+              "model": "claude-opus-5-6",
               "effort": "xhigh",
-              "why": "연구 설계·분석처럼 여러 단계 추론이 필요한 일이에요. Opus 5.5는 Artificial Analysis 지능 지수 v5 발표 때 58점(max 노력)으로 1위였던 최상위권 모델이고 노력을 올릴수록 점수가 높아지는 모델이에요."
+              "why": "연구 설계·분석처럼 여러 단계 추론이 필요한 일이에요. Opus 5.6은 제조사 발표 표 기준 Artificial Analysis 지능 지수 v5.1 65점(max 노력)으로 Fable 5.2(62)·GPT-6.3 Astra(61)보다 높고, 노력을 올릴수록 점수가 높아지는 모델이에요."
             },
             "free": {
-              "model": "claude-sonnet-5-5",
+              "model": "claude-sonnet-5-6",
               "effort": "high",
               "why": "무료로 쓸 수 있는 모델 중 종합 지수가 높은 편으로 보고된 모델이에요."
             }
@@ -1136,7 +1136,7 @@
           },
           "alternatives": [
             {
-              "model": "claude-sonnet-5-5",
+              "model": "claude-sonnet-5-6",
               "effort": "medium",
               "why": "Artifacts로 도식을 HTML로 만들어 고치기 쉽게 받을 수도 있어요."
             }
