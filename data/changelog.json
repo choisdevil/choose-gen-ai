@@ -1,6 +1,20 @@
 {
   "entries": [
     {
+      "date": "2026-12-23",
+      "summary": "모델 추가·삭제 없음, 추천 변경 없음 (22개 출처 확인)",
+      "changes": [
+        "Claude: 공식 페이지 6곳 직접 확인 — Opus 5.6·Sonnet 5.6 발표 표(AA v5.1 Opus 5.6 65·Sonnet 5.6 59, FrontierCode 2.0·Terminal-Bench 4.1)와 Sonnet 5.6 무료 기본 모델, 유료 사용 한도 최대 2배(Pro·Max·Ultra·Team 등, 1월 3일 오후 4시 PT까지) 재확인. 요금제 표·Fable 5.2·Haiku 5.5 수치 변동 없음. 12월 22일 변경 기록: 프로젝트끼리 메시지 보내기(베타, Pro·Max·Ultra) — 모델 변경 아님",
+        "GPT-5.6 Sol: 12월 23일 ChatGPT Chat·Work·Codex 종료 예정 재확인(시각·시간대 미발표). 오늘 갱신 시점에는 실제 종료를 확인하지 못해 목록에 남김 — 종료 확인 후 삭제 예정",
+        "ChatGPT: Chat·Work 통합(Pro부터 단계 적용) 재확인. 12월 22일 Microsoft Office용 ChatGPT의 대화 기록 공유(9to5Mac)·ChatGPT for Marketing 플러그인 — 모델 목록 변경 아님. GPT-6.2 Cyber는 API·Codex 등 일부 고객용이라는 보도뿐이라 ChatGPT 제공은 확인되지 않음",
+        "Gemini: 12월 22일 Gemini Live 에이전트 업그레이드 무료 배포(Google 블로그), Gemini agent(한국 포함 무료)·Helium(Pro·Ultra 선택, 무료는 자동 선택) 재확인",
+        "AA 지수 v5.1 재확인(검색 요약, AA 원문 차단): Fable 5.2 62, GPT-6.3 Astra 61, Neon 59, Opus 5.5·Helium 55, GPT-6.2 Sol 54. Opus 5.6·Sonnet 5.6의 AA 자체 점수와 Arena 순위는 검색에서 아직 나오지 않음",
+        "2027학년도 수능 LLM 풀이(아주경제)·2026 수능 GPT-6 Astra 450(Korea Times) 재확인",
+        "SNS 후기: 새로 반영한 공개 후기 없음",
+        "확인 불가: GPT-5.6 Sol 실제 종료 여부, Opus 5.6·Sonnet 5.6의 AA 원문 점수·Arena 순위·문맥 길이·앱 기본 노력·무료 요금제 노력 선택 여부, 무료 요금제에서 Sonnet 5.5 선택 가능 여부, GPT-6.2 Astra의 v5.1 점수, Arena 텍스트 전체 순위(기존 값 유지), Gemini Helium의 앱 사고 단계·AI Plus 직접 선택·AI Mode 기본 여부, Plus 계정 Chat·Work 통합 완료 시점, GPT-6.2 Astra 종료 일정, 맞춤형 GPT 실제 종료 여부, Nano Banana 3 무료 한도·만 18세 미만 사용 여부, Neon 앱 한도, Carbon 단계·한도, 2027 수능 대시보드 원문(차단)"
+      ]
+    },
+    {
       "date": "2026-12-22",
       "summary": "Claude Opus 5.6·Sonnet 5.6 추가, Claude 추천 전체를 5.6으로 교체 (24개 출처 확인)",
       "changes": [
@@ -742,16 +756,6 @@
         "벤치마크 재확인: AA 지능 지수(Opus 58·Sonnet 56·Astra 53·Sol 48), 수능 풀이 보도(Astra 450점), Haiku 5.5 발표 표(직접 확인). 집계 사이트(benchlm)의 GPT-5.6 Sol 58.9%는 제공사 자체 보고·2차 자료 기반이라 반영하지 않음",
         "SNS 후기: 새로 반영한 공개 후기 없음",
         "확인 불가: ChatGPT의 GPT-5.6 Sol 메뉴 유지 여부, ChatGPT Slides 대상 요금제, Argon 앱 한도·할인 가격 기간, Arena 텍스트 현재 순위(10월 2일 스냅숏 Argon 1525 1위 보도와 다른 보도가 엇갈림), Arena 이미지·영상 10월 순위"
-      ]
-    },
-    {
-      "date": "2026-10-20",
-      "summary": "변경 없음 — 모델·추천 유지 (8개 출처 확인)",
-      "changes": [
-        "새 모델·앱 변경 없음: Anthropic 뉴스룸(직접 확인, 10월 18일 이후 새 글 없음), OpenAI(영국 음성 캠페인·소송 보도), Google(Android 메시지 사기 탐지 기능)",
-        "벤치마크 재확인: AA 지능 지수(Opus 58·Sonnet 56·Astra 53·Sol 48), 수능 풀이 보도(Astra 450점). Haiku 5.5 점수는 오늘 재확인하지 못해 번역 무료 추천 이유에서 숫자를 뺌(추천은 유지)",
-        "SNS 후기: 새로 반영한 공개 후기 없음",
-        "확인 불가: ChatGPT의 GPT-5.6 Sol 메뉴 유지 여부, ChatGPT Slides 대상 요금제, Argon 앱 한도, Arena 텍스트 현재 순위"
       ]
     }
   ]
