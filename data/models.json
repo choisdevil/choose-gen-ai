@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T08:10:00+09:00",
+  "updatedAt": "2026-12-24T08:10:00+09:00",
   "effortLevels": [
     {
       "id": "low",
@@ -35,7 +35,7 @@
         "free": false,
         "plan": "Claude Pro 이상 (월 $20, 연간 결제 시 월 $17) — 요금제 표 기준 무료는 Opus 미제공. 12월 21일~1월 3일 유료 요금제 사용 한도 최대 2배"
       },
-      "summary": "12월 21일 Anthropic이 공개한 Opus 5.5 후속 모델로 가격은 같음. 제조사 발표 표 기준 Artificial Analysis 지능 지수 v5.1 65점(max)으로 Fable 5.2(62)·GPT-6.3 Astra(61)·Gemini 4 Neon(59)·Opus 5.5(55)보다 높고, high 노력에서도 GPT-6.3 Astra 최고점(61)과 같은 점수를 약 3분의 1 비용으로 냈다고 발표. Terminal-Bench 4.1 73.0%, FrontierCode 2.0 57.6%(xhigh). AA 원문에서 같은 점수는 아직 확인하지 못함. 사고(thinking)는 항상 켜져 있고 끌 수 없음. 생물학·암호·일부 AI 연구 요청은 안전장치에 따라 이전 모델로 넘겨질 수 있음. Opus 5.5·Sonnet 5.5도 계속 쓸 수 있음. 새 3D 모델 만들기(Claude 3D Builds, 베타)도 함께 공개.",
+      "summary": "12월 21일 Anthropic이 공개한 Opus 5.5 후속 모델로 가격은 같음. 제조사 발표 표 기준 Artificial Analysis 지능 지수 v5.1 65점(max)으로 Fable 5.2(62)·GPT-6.3 Astra(61)·Gemini 4 Neon(59)·Opus 5.5(55)보다 높고, high 노력에서도 GPT-6.3 Astra 최고점(61)과 같은 점수를 약 3분의 1 비용으로 냈다고 발표. Terminal-Bench 4.1 73.0%, FrontierCode 2.0 57.6%(xhigh). Artificial Analysis도 12월 21일 자체 측정으로 65점(max; xhigh 62, high 61, medium 59, low 59)으로 1위라고 발표했고 Claude Code 기준 코딩 에이전트 지수는 60점(검색 요약, AA 원문 차단). 사고(thinking)는 항상 켜져 있고 끌 수 없음. 생물학·암호·일부 AI 연구 요청은 안전장치에 따라 이전 모델로 넘겨질 수 있음. Opus 5.5·Sonnet 5.5도 계속 쓸 수 있음. 새 3D 모델 만들기(Claude 3D Builds, 베타)도 함께 공개.",
       "effortGuide": {
         "low": "Claude에서 모델을 Opus 5.6로 고르고 노력(Effort)을 Low로 설정하세요.",
         "medium": "모델 Opus 5.6, 노력 Medium.",
@@ -44,7 +44,7 @@
         "max": "모델 Opus 5.6, 노력 Max. 응답이 느리고 사용량을 많이 씁니다."
       },
       "verification": "official",
-      "lastVerified": "2026-12-23",
+      "lastVerified": "2026-12-24",
       "sources": [
         {
           "title": "Anthropic — Claude Opus 5.6·Sonnet 5.6 발표 (12월 21일)",
@@ -61,6 +61,10 @@
         {
           "title": "Claude 변경 기록 (12월 21일)",
           "url": "https://claude.com/changelog"
+        },
+        {
+          "title": "Artificial Analysis — Claude Opus 5.6·Sonnet 5.6 (12월 21일)",
+          "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6"
         }
       ]
     },
@@ -75,7 +79,7 @@
         "free": true,
         "plan": "무료 (12월 21일부터 Claude 무료 요금제의 기본 모델, 사용 한도 있음)·유료 요금제 전체"
       },
-      "summary": "12월 21일 Anthropic이 공개한 Sonnet 5.5 후속 모델로 Claude 무료 요금제의 새 기본 모델. 가격은 Sonnet 5.5와 같고 API 기준 Opus 5.6의 절반. 제조사 발표 표 기준 Artificial Analysis 지능 지수 v5.1 59점으로 Sonnet 5.5(52)·Gemini Helium(55)·GPT-6.2 Sol(54)보다 높고 Gemini 4 Neon(59)과 같음. FrontierCode 2.0 52.1%(xhigh), Terminal-Bench 4.1 67.9%(Sonnet 5.5 68.8%). Anthropic은 Low 노력으로도 Sonnet 5.5보다 낫다고 설명. 사고(thinking)는 항상 켜져 있음. 문맥 길이는 발표에 없음(요금제 페이지는 '모델에 따라 최대 1M'). AA 원문에서 같은 점수는 아직 확인하지 못함.",
+      "summary": "12월 21일 Anthropic이 공개한 Sonnet 5.5 후속 모델로 Claude 무료 요금제의 새 기본 모델. 가격은 Sonnet 5.5와 같고 API 기준 Opus 5.6의 절반. 제조사 발표 표 기준 Artificial Analysis 지능 지수 v5.1 59점으로 Sonnet 5.5(52)·Gemini Helium(55)·GPT-6.2 Sol(54)보다 높고 Gemini 4 Neon(59)과 같음. FrontierCode 2.0 52.1%(xhigh), Terminal-Bench 4.1 67.9%(Sonnet 5.5 68.8%). Anthropic은 Low 노력으로도 Sonnet 5.5보다 낫다고 설명. 사고(thinking)는 항상 켜져 있음. 문맥 길이는 발표에 없음(요금제 페이지는 '모델에 따라 최대 1M'). Artificial Analysis 모델 페이지도 59점(max; xhigh 57, high 54, medium 49, low 46)으로 적었다는 검색 요약이 있음(AA 원문 차단).",
       "effortGuide": {
         "low": "Claude에서 모델을 Sonnet 5.6로 고르고 노력(Effort)을 Low로 설정하세요. 무료 요금제에서 노력 선택지가 보이지 않으면 기본값(Default 표시) 그대로 쓰세요.",
         "medium": "모델 Sonnet 5.6, 노력 Medium.",
@@ -84,7 +88,7 @@
         "max": "모델 Sonnet 5.6, 노력 Max. 응답이 느리고 사용량을 많이 씁니다."
       },
       "verification": "official",
-      "lastVerified": "2026-12-23",
+      "lastVerified": "2026-12-24",
       "sources": [
         {
           "title": "Anthropic — Claude Opus 5.6·Sonnet 5.6 발표 (12월 21일)",
@@ -101,6 +105,10 @@
         {
           "title": "Claude 변경 기록 (12월 21일)",
           "url": "https://claude.com/changelog"
+        },
+        {
+          "title": "Artificial Analysis — Claude Sonnet 5.6",
+          "url": "https://artificialanalysis.ai/models/claude-sonnet-5-6"
         }
       ]
     },
@@ -124,7 +132,7 @@
         "max": "모델 Opus 5.5, 노력 Max. 응답이 느리고 사용량을 많이 씁니다."
       },
       "verification": "official",
-      "lastVerified": "2026-12-23",
+      "lastVerified": "2026-12-24",
       "sources": [
         {
           "title": "Anthropic — Claude Opus 5.5",
@@ -168,7 +176,7 @@
         "max": "모델 Sonnet 5.5, 노력 Max. 선택지가 없으면 가장 높은 단계를 쓰세요."
       },
       "verification": "official",
-      "lastVerified": "2026-12-23",
+      "lastVerified": "2026-12-24",
       "sources": [
         {
           "title": "Anthropic — Claude Sonnet 5.5",
@@ -208,7 +216,7 @@
         "max": "모델 Fable 5.2, 노력 Max. 사용 크레딧·한도를 빨리 씁니다."
       },
       "verification": "official",
-      "lastVerified": "2026-12-23",
+      "lastVerified": "2026-12-24",
       "sources": [
         {
           "title": "Anthropic — Introducing Claude Fable 5.2 and Claude Mythos 5.2",
@@ -248,7 +256,7 @@
         "max": "모델 Fable 5.1, 노력 Max."
       },
       "verification": "official",
-      "lastVerified": "2026-12-23",
+      "lastVerified": "2026-12-24",
       "sources": [
         {
           "title": "Anthropic — Claude Fable 5.1",
@@ -280,7 +288,7 @@
         "max": "모델 Haiku 5.5, 노력 Max. 복잡한 결과물이 필요하면 Haiku보다 Sonnet 5.5·Opus 5.5가 알맞아요."
       },
       "verification": "official",
-      "lastVerified": "2026-12-23",
+      "lastVerified": "2026-12-24",
       "sources": [
         {
           "title": "Anthropic — Introducing Claude Haiku 5.5",
@@ -307,7 +315,7 @@
         "free": false,
         "plan": "ChatGPT Plus 이상 (월 $20)"
       },
-      "summary": "OpenAI 모델 릴리스 노트 기준 12월 23일 ChatGPT Chat·Work·Codex에서 GPT-5.6 Sol 종료 예정(검색 요약, TechRadar·Android Headlines 보도 일치) — 그 전까지는 사용 가능하며, 후속으로 GPT-6.2 Sol이 11월 23일부터 유료 Chat 탭에 적용 중. 이 사이트의 추천은 12월 3일 GPT-6.2 Sol로 옮김. 10월 7일부터 ChatGPT 일반 채팅(Chat)의 모델 메뉴에서 'GPT-6'이 기본('Latest' 대체)이 되어 Plus 이상의 Instant~Extra High는 GPT-6 Sol이 담당. OpenAI 도움말에 따르면 GPT-5.6을 직접 고르면 계속 GPT-5.6 Sol로 쓸 수 있음. '2026 수능 LLM 풀이'에서 GPT-6 Astra 다음 상위권으로 보도됨(GPT-5.6 Sol 점수는 보도마다 448.5·446.5점으로 다름). 이전 Instant 단계를 맡던 GPT-5.5는 10월 14일 ChatGPT에서 종료(9월 공지)되어, GPT-5.6 선택 시 Instant 단계의 실제 모델은 확인하지 못함. 단, GPT-6 전환 뒤 일부 Plus 계정(iOS 앱 등)의 모델 메뉴에서 GPT-5.6 Sol이 보이지 않는다는 사용자 보고와 3차 자료가 있어 공식 도움말과 엇갈림.",
+      "summary": "OpenAI 모델 릴리스 노트 기준 12월 23일(태평양시 오전 10시부터) ChatGPT Chat·Work·Codex에서 GPT-5.6 Sol 종료를 목표로 함 — 12월 24일 아침(한국 시각) 갱신 시점에는 실제 종료 완료를 확인하지 못함(검색 요약, TechRadar·Android Headlines 보도 일치) — 그 전까지는 사용 가능하며, 후속으로 GPT-6.2 Sol이 11월 23일부터 유료 Chat 탭에 적용 중. 이 사이트의 추천은 12월 3일 GPT-6.2 Sol로 옮김. 10월 7일부터 ChatGPT 일반 채팅(Chat)의 모델 메뉴에서 'GPT-6'이 기본('Latest' 대체)이 되어 Plus 이상의 Instant~Extra High는 GPT-6 Sol이 담당. OpenAI 도움말에 따르면 GPT-5.6을 직접 고르면 계속 GPT-5.6 Sol로 쓸 수 있음. '2026 수능 LLM 풀이'에서 GPT-6 Astra 다음 상위권으로 보도됨(GPT-5.6 Sol 점수는 보도마다 448.5·446.5점으로 다름). 이전 Instant 단계를 맡던 GPT-5.5는 10월 14일 ChatGPT에서 종료(9월 공지)되어, GPT-5.6 선택 시 Instant 단계의 실제 모델은 확인하지 못함. 단, GPT-6 전환 뒤 일부 Plus 계정(iOS 앱 등)의 모델 메뉴에서 GPT-5.6 Sol이 보이지 않는다는 사용자 보고와 3차 자료가 있어 공식 도움말과 엇갈림.",
       "effortGuide": {
         "low": "모델 메뉴에서 GPT-5.6을 직접 고른 뒤 생각 강도 Instant. (GPT-6을 고르면 GPT-6 Sol이 답해요) 메뉴에 GPT-5.6이 보이지 않으면 GPT-6의 같은 단계를 쓰세요.",
         "medium": "모델 메뉴에서 GPT-5.6 → 생각 강도 Medium. 메뉴에 GPT-5.6이 보이지 않으면 GPT-6의 같은 단계를 쓰세요.",
@@ -316,7 +324,7 @@
         "max": "생각 강도 Pro — Pro 요금제 전용(GPT-6 메뉴에서는 GPT-6 Pro=Astra). Plus라면 High를 쓰세요."
       },
       "verification": "search-summary",
-      "lastVerified": "2026-12-23",
+      "lastVerified": "2026-12-24",
       "sources": [
         {
           "title": "OpenAI — GPT-6 and Intelligent UI for everyone (2026-10-07)",
@@ -452,7 +460,7 @@
         "max": "추론 슬라이더의 가장 높은 단계(Pro는 ‘Pro’ 단계가 보임). Persistent 모드는 발표상 Codex·API용이에요. 한도를 빨리 쓰니 꼭 필요한 일에만."
       },
       "verification": "search-summary",
-      "lastVerified": "2026-12-23",
+      "lastVerified": "2026-12-24",
       "sources": [
         {
           "title": "OpenAI Developers (X) — GPT-6.3 Astra 제공 범위 (2026-12-11)",
@@ -512,7 +520,7 @@
         "max": "Work 모드 → 모델 GPT-6.2 Astra → 가장 높은 추론 수준. 한도를 빨리 쓰니 꼭 필요한 일에만."
       },
       "verification": "search-summary",
-      "lastVerified": "2026-12-23",
+      "lastVerified": "2026-12-24",
       "sources": [
         {
           "title": "OpenAI — Introducing GPT-6.2 Astra and Sol",
@@ -564,7 +572,7 @@
         "max": "Work 모드 → 모델 GPT-6.2 Sol → 가장 높은 추론 수준. 더 어려운 작업이면 같은 Work 모드에서 GPT-6.2 Astra를 고르세요."
       },
       "verification": "search-summary",
-      "lastVerified": "2026-12-23",
+      "lastVerified": "2026-12-24",
       "sources": [
         {
           "title": "OpenAI — Introducing GPT-6.2 Astra and Sol",
@@ -652,7 +660,7 @@
         "max": "Work 모드 → GPT-6 Astra → 추론 수준 높음(Higher, 최고 단계). 한도를 빨리 쓰니 꼭 필요한 일에만."
       },
       "verification": "search-summary",
-      "lastVerified": "2026-12-23",
+      "lastVerified": "2026-12-24",
       "sources": [
         {
           "title": "OpenAI — GPT-6 Astra",
@@ -860,7 +868,7 @@
         "max": "모델 4 Carbon, 보이는 가장 높은 노력 단계. 단계 구성은 확인 불가."
       },
       "verification": "search-summary",
-      "lastVerified": "2026-12-23",
+      "lastVerified": "2026-12-24",
       "sources": [
         {
           "title": "9to5Google — Gemini 4 Carbon rolling out to Gemini app for AI Ultra (2026-11-10)",
@@ -900,7 +908,7 @@
         "max": "모델 4 Neon → Extra High가 가장 높은 단계예요(별도 max 없음). AI Ultra라면 Gemini 4 Carbon(가장 복잡한 작업)도 고를 수 있어요."
       },
       "verification": "search-summary",
-      "lastVerified": "2026-12-23",
+      "lastVerified": "2026-12-24",
       "sources": [
         {
           "title": "Google — Introducing Gemini 4 Neon",
@@ -952,7 +960,7 @@
         "max": "AI Pro 이상이면 Gemini 4 Neon(가장 높은 사고 단계), AI Ultra라면 Gemini 4 Carbon을 고르세요."
       },
       "verification": "search-summary",
-      "lastVerified": "2026-12-23",
+      "lastVerified": "2026-12-24",
       "sources": [
         {
           "title": "9to5Google — Gemini Helium, Hydrogen 대체 (2026-12-18)",
@@ -992,7 +1000,7 @@
         "max": "별도 노력 설정이 없어요. 필요한 자료만 골라 올리면 답이 더 정확해집니다."
       },
       "verification": "search-summary",
-      "lastVerified": "2026-12-23",
+      "lastVerified": "2026-12-24",
       "sources": [
         {
           "title": "Google — NotebookLM is now Gemini Notebook",
@@ -1072,7 +1080,7 @@
         "max": "노력 설정은 없어요. 원하는 구도·글자·스타일을 구체적으로 적으세요."
       },
       "verification": "search-summary",
-      "lastVerified": "2026-12-23",
+      "lastVerified": "2026-12-24",
       "sources": [
         {
           "title": "Google — Nano Banana 3 (2026-12-08)",
