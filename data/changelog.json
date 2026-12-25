@@ -1,6 +1,21 @@
 {
   "entries": [
     {
+      "date": "2026-12-26",
+      "summary": "모델 추가·삭제 없음, 추천 변경 없음 (22개 출처 확인)",
+      "changes": [
+        "Sonnet 5.6 AA 점수 정리: AA 모델 페이지 기준 59점(max), xhigh 57·high 54·medium 49·low 46으로 확인 — 어제 엇갈렸던 57점은 xhigh 점수(AA 기사 ‘Sonnet 5.6(xhigh)이 Opus 5.5(max)보다 2점 높음’). 어제 ‘확인 불가’로 바꾼 설명을 이 수치로 다시 고침(검색 요약, AA 원문 차단)",
+        "Arena: Opus 5.6(high) 에이전트 지수 1,365점 4위·Code Arena WebDev 1,853점 2위, Sonnet 5.6(max) 에이전트 지수 1,346점 4위(스냅샷에 따라 5위) — Arena 모델 페이지 검색 요약. 텍스트 리더보드 순위는 확인되지 않아 기존 Arena 텍스트 값 유지",
+        "Claude: 공식 페이지 6곳 직접 확인 — 요금제 표(Free=Sonnet·Haiku, Pro 이상 Opus, Fable은 Pro 사용 크레딧·Max·Ultra 주간 한도 절반)·Opus 5.6·Sonnet 5.6 발표 표·Fable 5.2·Haiku 5.5 수치 변동 없음, Sonnet 5.6 무료 기본 모델·유료 사용 한도 최대 2배(12월 21일~1월 3일) 유지. 12월 24~26일 새 글·변경 기록 없음(뉴스 상단의 12월 25일 항목은 제목을 확인하지 못함)",
+        "ChatGPT: ChatGPT Work와 Chat 사용 한도가 하나로 합쳐졌다는 보도(TechRadar), 소리 생성 유료 전체 확대(Android Headlines, 12월 24일) — 모델 목록 변경 아님. Chat·Work 통합 슬라이더(Default=GPT-6.2 Sol+GPT-6.3 Astra, Pro는 최상위 ‘Pro’ 단계 추가) 재확인",
+        "Gemini: 12월 25일자 새 모델 소식 없음. Helium·Gemini agent·Mac 앱 컴퓨터 사용(한국 포함) 재확인. 13세 미만 Gemini 기본 활성화 관련 FTC 합의 보도(12월 17일)는 단일 검색 결과라 세부 확인 불가",
+        "AA 지수 v5.1 재확인(검색 요약): Opus 5.6 65(72개 모델 중 1위), Fable 5.2 62, GPT-6.3 Astra 61, Sonnet 5.6·Neon 59, Opus 5.5·Helium 55, GPT-6.2 Sol 54",
+        "2027학년도 수능 LLM 풀이(아주경제)·2026 수능 GPT-6 Astra 450(Korea Times) 재확인",
+        "SNS 후기: 새로 반영한 공개 후기 없음",
+        "확인 불가: Opus 5.6·Sonnet 5.6의 Arena 텍스트 순위·문맥 길이·앱 기본 노력·무료 요금제 노력 선택 여부, 무료 요금제에서 Sonnet 5.5 선택 가능 여부, 기존 GPT-5.6 Sol 대화 처리 방식, GPT-6.2 Astra의 v5.1 점수, Gemini Helium의 앱 사고 단계·AI Plus 직접 선택·AI Mode 기본 여부, Plus 계정 Chat·Work 통합 완료 시점, GPT-6.2 Astra 종료 일정, 맞춤형 GPT 실제 종료 여부, Nano Banana 3 무료 한도·만 18세 미만 사용 여부, Neon 앱 한도, Carbon 단계·한도, 2027 수능 대시보드 원문(차단)"
+      ]
+    },
+    {
       "date": "2026-12-25",
       "summary": "GPT-5.6 Sol 삭제, 추천 변경 없음 (21개 출처 확인)",
       "changes": [
@@ -757,16 +772,6 @@
         "벤치마크: Arena 텍스트 설명을 Arena 공식 발표(Argon 1525 1위)와 10월 21일 집계(1524 1위) 기준으로 고침. AA 지능 지수에 Claude Fable 5.1 53점(Astra와 동점, 보도 기준) 추가. 수능 풀이(Astra 450) 재확인",
         "SNS 후기: 새로 반영한 공개 후기 없음",
         "확인 불가: Deep Think 종료 시점·AI Pro 적용 여부, ChatGPT의 GPT-5.6 Sol 메뉴 유지 여부, ChatGPT Slides 대상 요금제, Argon 앱 사용 한도, Opus 5.5 현재 Arena 텍스트 순위"
-      ]
-    },
-    {
-      "date": "2026-10-23",
-      "summary": "변경 없음 — 모델·추천 유지 (11개 출처 확인)",
-      "changes": [
-        "새 모델·앱 변경 없음: Anthropic 뉴스룸(직접 확인, 10월 22일 새 글은 Agent Skills 기부·생명과학 연구자 모집), Claude 요금제(직접 확인), OpenAI(10월 21일 광고 확대 이후 새 모델 없음), Google(Maps CarPlay·Android Auto Gemini, Argon AI Pro·Ultra 전용, AI Plus 11월 13일 Pro 선택 불가 재확인)",
-        "벤치마크 재확인: AA 지능 지수(AA 목록 기준 Opus 58 1위·Sonnet 56), 수능 풀이 보도(Astra 450), Haiku 5.5 발표 표(직접 확인). Arena 텍스트 설명을 집계 사이트들의 10월 15일 순서(Argon·Muse Wonder·Opus 5.5)로 갱신 — 오차 범위 안이라 추천 근거로 쓰지 않음",
-        "SNS 후기: 새로 반영한 공개 후기 없음",
-        "확인 불가: ChatGPT의 GPT-5.6 Sol 메뉴 유지 여부, ChatGPT Slides 대상 요금제, Gemini 앱의 Argon 사용 한도, GPT-6 Astra의 현재 AA 점수(2차 보도 53점만 확인), Arena 원문 순위, Arena 이미지·영상 10월 순위"
       ]
     }
   ]
