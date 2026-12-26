@@ -1,6 +1,20 @@
 {
   "entries": [
     {
+      "date": "2026-12-27",
+      "summary": "모델 추가·삭제 없음, 추천 변경 없음 (21개 출처 확인)",
+      "changes": [
+        "Claude: 공식 페이지 6곳 직접 확인 — 요금제 표(Free=Sonnet·Haiku, Pro 이상 Opus, Fable은 Pro 사용 크레딧·Max·Ultra 주간 한도 절반)·Opus 5.6·Sonnet 5.6 발표 표·Fable 5.2·Haiku 5.5 수치 변동 없음, Sonnet 5.6 무료 기본 모델·유료 사용 한도 최대 2배(12월 21일~1월 3일) 유지. 12월 23~27일 새 글·변경 기록 없음(12월 25일 Anthropic 발표는 검색에서도 찾지 못함)",
+        "Arena: Opus 5.6(high) 에이전트 지수 4위는 같으나 점수가 스냅샷마다 1,365·1,587점으로 달라 점수 표기를 ‘스냅샷마다 다름’으로 고침. 에이전트 코딩 지수 1,441점 2위(12월 23일 발표, Crypto Briefing) 추가. 텍스트 리더보드 순위는 여전히 확인되지 않아 기존 Arena 텍스트 값 유지",
+        "AA 지수 v5.1 재확인(검색 요약): Opus 5.6 65(1위), Fable 5.2 62, GPT-6.3 Astra 61, Sonnet 5.6(max)·Neon 59, Opus 5.5·Helium 55, GPT-6.2 Sol 54",
+        "ChatGPT: Chat·Work 통합 슬라이더 재확인 — Default는 GPT-6.2 Sol+GPT-6.3 Astra, 개인 Pro는 Sol의 Instant·Medium·High 뒤에 Astra의 Light·Medium·Pro 단계(OpenAI 도움말 검색 요약). 12월 26일자 새 모델 소식 없음",
+        "Gemini: Gemini 앱의 Gems가 Skills로 바뀐다는 보도(Emergent, WIRED 인용 — 무료·유료 모두, 공유·Drive 파일은 아직 미지원). 이 사이트 데이터에는 Gems 언급이 없어 바꾼 것 없음. Google Home의 Ask Home 기능 확대(12월 25일) — 모델 변경 아님",
+        "2027학년도 수능 LLM 풀이(아주경제)·2026 수능 GPT-6 Astra 450(Korea Times) 재확인",
+        "SNS 후기: 새로 반영한 공개 후기 없음",
+        "확인 불가: Opus 5.6·Sonnet 5.6의 Arena 텍스트 순위·문맥 길이·앱 기본 노력·무료 요금제 노력 선택 여부, Arena 에이전트 지수의 정확한 점수, 무료 요금제에서 Sonnet 5.5 선택 가능 여부, 기존 GPT-5.6 Sol 대화 처리 방식, GPT-6.2 Astra의 v5.1 점수, Gemini Gems→Skills 전환의 공식 발표 내용, Gemini Helium의 앱 사고 단계·AI Plus 직접 선택·AI Mode 기본 여부, Plus 계정 Chat·Work 통합 완료 시점, GPT-6.2 Astra 종료 일정, 맞춤형 GPT 실제 종료 여부, Nano Banana 3 무료 한도·만 18세 미만 사용 여부, Neon 앱 한도, Carbon 단계·한도, 2027 수능 대시보드 원문(차단)"
+      ]
+    },
+    {
       "date": "2026-12-26",
       "summary": "모델 추가·삭제 없음, 추천 변경 없음 (22개 출처 확인)",
       "changes": [
@@ -761,17 +775,6 @@
         "벤치마크 재확인: AA 지능 지수(Opus 58·Sonnet 56·Astra·Fable 5.1 53, 보도 기준), Arena 텍스트(Argon 1524 1위·Opus 5.5 약 1508 3위, 10월 17일 스냅숏 보도), 수능 풀이(Astra 450), Haiku 5.5 발표 표(직접 확인)",
         "SNS 후기: 새로 반영한 공개 후기 없음",
         "확인 불가: Deep Think 종료 시점, ChatGPT의 GPT-5.6 Sol 메뉴 유지 여부, ChatGPT Slides 대상 요금제, Argon 앱 사용 한도 수치, Arena 이미지·영상 10월 순위"
-      ]
-    },
-    {
-      "date": "2026-10-24",
-      "summary": "변경 없음 — 모델·추천 유지, Gemini Deep Think 대체 예정 안내 반영 (13개 출처 확인)",
-      "changes": [
-        "새 모델 없음: Anthropic 뉴스룸·Claude 요금제·Haiku 5.5 발표(직접 확인), OpenAI(10월 16일 GPT-6 Pro 업데이트 이후 새 모델 없음, Astra는 Pro·Business·Enterprise 채팅 / Plus는 Work·Codex 그대로), Google(10월 23일 Android 앱 설정 화면 개편)",
-        "Gemini 3.1 Pro 노력 안내(최대): 10월 22일 9to5Google 보도 — AI Ultra 앱에 ‘Argon이 곧 Deep Think를 대체’ 안내. Deep Think가 없으면 Argon이나 노력 High를 쓰라고 덧붙임",
-        "벤치마크: Arena 텍스트 설명을 Arena 공식 발표(Argon 1525 1위)와 10월 21일 집계(1524 1위) 기준으로 고침. AA 지능 지수에 Claude Fable 5.1 53점(Astra와 동점, 보도 기준) 추가. 수능 풀이(Astra 450) 재확인",
-        "SNS 후기: 새로 반영한 공개 후기 없음",
-        "확인 불가: Deep Think 종료 시점·AI Pro 적용 여부, ChatGPT의 GPT-5.6 Sol 메뉴 유지 여부, ChatGPT Slides 대상 요금제, Argon 앱 사용 한도, Opus 5.5 현재 Arena 텍스트 순위"
       ]
     }
   ]
