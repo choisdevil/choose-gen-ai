@@ -1,6 +1,21 @@
 {
   "entries": [
     {
+      "date": "2026-12-30",
+      "summary": "모델 추가·삭제 없음, 추천 변경 없음 (20개 출처 확인)",
+      "changes": [
+        "ChatGPT Chat·Work 통합: OpenAI 도움말(검색 요약, 원문 차단) 한 곳에 ‘ChatGPT Plus에서 웹·모바일·데스크톱으로 Chat과 Work를 함께 쓸 수 있다’는 문구가 새로 확인됨. 다른 도움말은 ‘Pro·Business 제공, Enterprise 베타, Plus 순차 적용 중’으로 적어 완료 여부는 엇갈림 — GPT-6.3 Astra·GPT-6.2 Sol 설명에 반영하고, 통합 전 계정용 안내는 유지",
+        "Claude: 공식 페이지 6곳 직접 확인 — 요금제 표(Free=Sonnet·Haiku, Pro 이상 Opus, Fable은 Pro 사용 크레딧·Max·Ultra 주간 한도 절반)·Opus 5.6·Sonnet 5.6 발표 표·Fable 5.2·Haiku 5.5 수치 변동 없음, Sonnet 5.6 무료 기본 모델·유료 사용 한도 최대 2배(12월 21일~1월 3일) 유지. 12월 23~30일 새 글·변경 기록 없음",
+        "ChatGPT 기타: Codex Cloud에서 Mac 없이 iPhone·iPad 앱 미리보기(Plus·Pro·Business, 9to5Mac 12월 28일), 무료 사용량 초기화 제공 보도(XDA) — 모델 목록 변경 아님",
+        "AA 지수 v5.1 재확인(검색 요약): Opus 5.6 65(xhigh 62.0·high 61.2), Fable 5.2 62, GPT-6.3 Astra 61, Sonnet 5.6(max)·Neon 59, Opus 5.5·Helium 55, GPT-6.2 Sol 54 — 변동 없음",
+        "Arena: Opus 5.6(medium) 텍스트 1,494점 19위(창작 글쓰기 부문 1,503점 9위)·Sonnet 5.6(medium) 1,492점 20위 재확인",
+        "Gemini: Carbon·Neon 암호 해독 관련 안전장치(12월 27일) 외 새 모델 소식 없음",
+        "2027학년도 수능 LLM 풀이(아주경제)·2026 수능 GPT-6 Astra 450(Korea Times) 재확인",
+        "SNS 후기: 새로 반영한 공개 후기 없음",
+        "확인 불가: Plus 계정 Chat·Work 통합 완료 여부(도움말끼리 엇갈림), Opus 5.6·Sonnet 5.6의 high·max 노력 Arena 텍스트 점수·문맥 길이·앱 기본 노력·무료 요금제 노력 선택 여부, 무료 요금제에서 Sonnet 5.5 선택 가능 여부, 기존 GPT-5.6 Sol 대화 처리 방식, GPT-6.2 Astra의 v5.1 점수, Gemini Spark·Omni 배포 날짜, Gemini Gems→Skills 전환 공식 내용, Gemini Helium의 앱 사고 단계·AI Plus 직접 선택·AI Mode 기본 여부, GPT-6.2 Astra 종료 일정, 맞춤형 GPT 실제 종료 여부, Nano Banana 3 무료 한도·만 18세 미만 사용 여부, Neon 앱 한도, Carbon 단계·한도, 2027 수능 대시보드 원문(차단)"
+      ]
+    },
+    {
       "date": "2026-12-29",
       "summary": "변경 없음 — 모델·추천 유지 (19개 출처 확인)",
       "changes": [
@@ -772,17 +787,6 @@
         "GPT-6.1 Terra: 일반 채팅 제외·Work·Codex 제공 재확인, v5 51점 추가",
         "SNS 후기: 새로 반영한 공개 후기 없음",
         "확인 불가: v5 기준 Gemini 무료(Flash-Lite)·GPT-6 Luna(max) 점수, GPT-6.1 Terra의 Business 제공 여부, Deep Think 종료 시점, ChatGPT의 GPT-5.6 Sol 메뉴 유지 여부, ChatGPT Slides 대상 요금제, Argon 앱 사용 한도, Arena 텍스트 현재 순위"
-      ]
-    },
-    {
-      "date": "2026-10-28",
-      "summary": "GPT-6.1 Terra(ChatGPT Work) 추가 — 추천 유지 (14개 출처 확인)",
-      "changes": [
-        "모델 추가: GPT-6.1 Terra — 10월 26일 OpenAI 발표, Plus·Pro·Enterprise·Edu의 ChatGPT Work·Codex에서 제공(일반 채팅 제외). openai.com 원문은 네트워크 정책으로 열지 못해 검색 요약(9to5Mac·BleepingComputer 등)으로 확인 → verification: search-summary. 근거가 부족해 추천에는 아직 쓰지 않음",
-        "기타 새 소식(모델 변경 아님): Anthropic 10월 26일 IPO S-1 제출·10월 27일 미국 GSA 정부 고객 할인(직접 확인), Google Gemini Live 버튼·Android 화면 개편",
-        "벤치마크 재확인: AA 지능 지수(Opus 5.5 57.6·Sonnet 5.5 56.0·Astra 52.7 — 10월 17·23일 기준 보도), Arena 텍스트(Argon 1위, 10월 22일 기준 보도), 수능 풀이(Astra 450·GPT-5.6 448.5), Haiku 5.5 발표 표(직접 확인)",
-        "SNS 후기: 새로 반영한 공개 후기 없음",
-        "확인 불가: GPT-6.1 Terra의 AA 지능 지수·앱 추론 단계 이름·Business 요금제 제공 여부, 10월 27일(KST) 정기 갱신 미실행, Deep Think 종료 시점, ChatGPT의 GPT-5.6 Sol 메뉴 유지 여부, ChatGPT Slides 대상 요금제, Argon 앱 사용 한도, Opus 5.5 현재 Arena 텍스트 순위"
       ]
     }
   ]
