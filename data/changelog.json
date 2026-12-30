@@ -1,6 +1,21 @@
 {
   "entries": [
     {
+      "date": "2026-12-31",
+      "summary": "모델 추가·삭제 없음, 추천 변경 없음 (20개 출처 확인)",
+      "changes": [
+        "Sonnet 5.6 AA 점수 표기 수정: 오늘 검색에서도 모델 페이지·비교표(hwbusters 59.1)는 59점(max), AA 기사 인용은 ‘Sonnet 5.6(max) 57점’으로 계속 엇갈려 12월 26일 ‘57점은 xhigh’로 정리한 설명을 ‘출처마다 엇갈림, 정확한 값 확인 불가’로 고침. 추천 이유에는 이 점수를 쓰지 않아 추천 변경 없음. Anthropic 발표 표(59)는 제조사 수치로 유지",
+        "Arena: Opus 5.6(medium) 텍스트 1,494점 19위·창작 글쓰기 9위, Sonnet 5.6(medium) 1,492점 20위 재확인(12월 24일 기준). Opus 5.6(high) 에이전트 코딩 지수 점수가 1,441·1,432점으로 스냅샷마다 달라 ‘2위(점수는 스냅샷마다 다름)’로 고침",
+        "Claude: 공식 페이지 6곳 직접 확인 — 요금제 표(Free=Sonnet·Haiku, Pro 이상 Opus, Fable은 Pro 사용 크레딧·Max·Ultra 주간 한도 절반)·Opus 5.6·Sonnet 5.6 발표 표·Fable 5.2·Haiku 5.5 수치 변동 없음, Sonnet 5.6 무료 기본 모델·유료 사용 한도 최대 2배(12월 21일~1월 3일) 유지. 12월 23~31일 새 글·변경 기록 없음",
+        "ChatGPT: OpenAI가 ChatGPT·Codex 사용량을 한 번 더 초기화하고 ‘당분간 마지막’이라고 밝힘(Notebookcheck). Plus의 Chat·Work 통합은 오늘 검색에서도 ‘Business 등 일부 제공, 단계적 적용’으로만 확인돼 완료 여부 확인 불가 유지",
+        "Gemini: Gemini Live가 말하는 동안 Android 앱을 직접 조작하는 기능 개발 중이라는 코드 분석 보도(Android Headlines, 출시 전), 테스트 시스템에서 Gemini 모델 2종의 코드가 유출됐다는 보도 — 모델 목록 변경 아님",
+        "AA 지수 v5.1 재확인(검색 요약): Opus 5.6 65(high 61), Fable 5.2 62, GPT-6.3 Astra 61, Neon 59, Opus 5.5·Helium 55, GPT-6.2 Sol 54",
+        "2027학년도 수능 LLM 풀이(아주경제)·2026 수능 GPT-6 Astra 450(Korea Times) 재확인",
+        "SNS 후기: 새로 반영한 공개 후기 없음",
+        "확인 불가: Sonnet 5.6의 AA 자체 점수(59/57), Plus 계정 Chat·Work 통합 완료 여부, Opus 5.6·Sonnet 5.6의 high·max 노력 Arena 텍스트 점수·문맥 길이·앱 기본 노력·무료 요금제 노력 선택 여부, 무료 요금제에서 Sonnet 5.5 선택 가능 여부, 기존 GPT-5.6 Sol 대화 처리 방식, GPT-6.2 Astra의 v5.1 점수, Gemini Spark·Omni 배포 날짜, Gemini Gems→Skills 전환 공식 내용, Gemini Helium의 앱 사고 단계·AI Plus 직접 선택·AI Mode 기본 여부, GPT-6.2 Astra 종료 일정, 맞춤형 GPT 실제 종료 여부, Nano Banana 3 무료 한도·만 18세 미만 사용 여부, Neon 앱 한도, Carbon 단계·한도, 2027 수능 대시보드 원문(차단)"
+      ]
+    },
+    {
       "date": "2026-12-30",
       "summary": "모델 추가·삭제 없음, 추천 변경 없음 (20개 출처 확인)",
       "changes": [
@@ -775,18 +790,6 @@
         "Arena 텍스트(Argon 1위, 10월 22일 스냅숏 분석), 수능 풀이(Astra 450·GPT-5.6 448.5), AI Plus 11월 13일 Pro 선택 불가 재확인",
         "SNS 후기: 새로 반영한 공개 후기 없음",
         "확인 불가: GPT-6.1 Terra·Gemini 4 Argon·GPT-6 Sol·Luna의 v5 점수, Gemini 4 Carbon 59점의 AA 원문 확인, Deep Think 종료 시점, ChatGPT의 GPT-5.6 Sol 메뉴 유지 여부, ChatGPT Slides 대상 요금제, Argon 앱 사용 한도"
-      ]
-    },
-    {
-      "date": "2026-10-29",
-      "summary": "Artificial Analysis 지수 v5 반영 — 모델 추가·삭제 없음, 추천 모델 유지(이유 문구만 수정) (15개 출처 확인)",
-      "changes": [
-        "벤치마크: Artificial Analysis가 10월 27일 지능 지수 v5로 개편 — Opus 5.5 58·Astra 57·GPT-6.1 Sol 55·Sonnet 5.5 54·Terra 51·Argon 50·Haiku 5.5 36. 추천 이유와 모델 설명의 v4.3 수치(Sonnet 56 ‘2위’, Astra 53, 6.1 Sol 52, Haiku 43, Luna 38, Argon 53, GPT-6 Sol 48)를 v5 수치로 교체. 무료 추천 이유의 ‘가장 높아요’는 v5에서 비교 대상 전체 점수를 확인하지 못해 ‘높은 편’으로 완화",
-        "Google Gemini 4 Carbon(10월 28일 발표, v5 59점 1위)은 보안 파트너에게만 단계적으로 제공되고 Gemini 앱 제공 일정이 없어 목록에 추가하지 않음. Opus 5.5 설명은 ‘앱으로 쓸 수 있는 모델 중 1위’로 고침",
-        "새 소식(모델 변경 아님): Anthropic AI for Science 확대(10월 28일, 직접 확인), Google Connected Apps 개발자 플랫폼 미리보기·학생 허브 몰입형 탐구, OpenAI 소송 보도",
-        "GPT-6.1 Terra: 일반 채팅 제외·Work·Codex 제공 재확인, v5 51점 추가",
-        "SNS 후기: 새로 반영한 공개 후기 없음",
-        "확인 불가: v5 기준 Gemini 무료(Flash-Lite)·GPT-6 Luna(max) 점수, GPT-6.1 Terra의 Business 제공 여부, Deep Think 종료 시점, ChatGPT의 GPT-5.6 Sol 메뉴 유지 여부, ChatGPT Slides 대상 요금제, Argon 앱 사용 한도, Arena 텍스트 현재 순위"
       ]
     }
   ]
